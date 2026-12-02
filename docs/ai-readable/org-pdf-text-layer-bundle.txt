@@ -1,6 +1,6 @@
 LUMINA-30 Organization PDF Text Layer Bundle
 This file is generated automatically. Do not edit by hand.
-Generated: 2026-12-01T08:39:55Z
+Generated: 2026-12-02T15:14:50Z
 Organization: lumina-30
 
 Authority:
