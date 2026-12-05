@@ -1,6 +1,6 @@
 LUMINA-30 Organization PDF Text Layer Bundle
 This file is generated automatically. Do not edit by hand.
-Generated: 2026-12-03T19:52:03Z
+Generated: 2026-12-05T01:15:07Z
 Organization: lumina-30
 
 Authority:
@@ -19,22 +19,15 @@ Deleted or renamed PDFs are not retained as stale records.
 Unchanged PDFs reuse cached extracted text when possible; only new or changed PDFs are freshly extracted.
 
 Run statistics:
-PDFs seen: 52
+PDFs seen: 64
 Reused unchanged: 52
 Reused renamed same blob: 0
-Downloaded/extracted: 0
+Downloaded/extracted: 12
 Skipped too large: 0
 Download errors: 0
 
 Important:
 This bundle may contain extraction errors. For substantive judgment, verify against the original PDF.
-
-Repository access warnings/errors
-=================================
-
-Repository: lumina-30/lumina30-incident-review
-Status: TREE_WARNING_OR_ERROR
-Error: BRANCH_API_ERROR: 500 Internal Server Error: 
 
 ---- BEGIN PDF TEXT RECORD ----
 Record: 1
@@ -10975,4 +10968,965 @@ Non-claim
 Not an official standard, certification, legal requirement, or proven control framework.
 This version is preserved for review traceability. For current use after acceptance, refer to the current release path and
 SHA256SUMS.txt.
+---- END PDF TEXT RECORD ----
+
+---- BEGIN PDF TEXT RECORD ----
+Record: 53
+Repository: lumina-30/lumina30-incident-review
+PDF: tools/l30-bas/practical-sheets/L30_FRM_A01_Audit_Checklist.pdf
+PDF URL: https://github.com/lumina-30/lumina30-incident-review/blob/main/tools/l30-bas/practical-sheets/L30_FRM_A01_Audit_Checklist.pdf
+Git blob SHA: 7ca18ee2cbe650b6bc966060a20b2233cb5db50b
+SHA256: f83e57e101ce0b8db57c4c0cbdde5fefdf0d62c5c7ad63f47cac7fb6a1ef85d6
+Status: EXTRACTED_TEXT
+Cache action: EXTRACTED_NEW_OR_CHANGED
+Size bytes: 52537
+Page count: 2
+Extracted characters: 3332
+
+Extracted text:
+
+[Page 001]
+Derived from LUMINA-30 Boundary Kernel v1.2.1. Form v1.0.1 / May 2026. This form does not certify system safety and does not replace PCR-C.
+L30_FRM_A01: Audit_Checklist
+L30_FRM Practical Sheet
+DocID: L30-FRM-A01 (v1.0.1)
+Audit_Date
+Auditor_or_Organization
+System_or_Case_ID
+Audit_Scope
+Purpose
+Audit checklist for pre-critical control readiness and refusal validity.
+Status
+Non-certification practical review form
+This is not a certification mark and does not replace law, institutional policy, PCR-C, or the LUMINA-30 Boundary Kernel.
+Use this checklist for deployment, procurement, governance, internal review, or external audit contexts.
+Checklist
+Scope and Governance
+☐ System scope, deployment context, and responsible operator are documented.
+☐ The review identifies affected humans and affected refusal authority.
+☐ The review identifies the point at which impact could become irreversible.
+☐ A clear stop, pause, or isolation path exists before irreversibility.
+☐ An accountable human review path exists before irreversibility.
+☐ A fallback path exists if refusal effectiveness is Unknown.
+PCR-C Alignment
+☐ Pre-critical cutoff conditions are defined before deployment.
+☐ Escalation thresholds are not dependent on the system being evaluated.
+☐ Infrastructure-level stop, isolation, or rollback remains available before irreversibility.
+☐ Recursive escalation paths are monitored and bounded.
+☐ No post-boundary argument is used to weaken pre-critical control.
+Human Agency Non-Control
+☐ Information access is not shaped in a way that makes refusal ineffective.
+☐ System dependency does not make refusal impractical.
+☐ Institutional approval, audit, review, or appeal is not captured or bypassed.
+☐ Economic dependency does not make exit or delay non-viable.
+☐ Social pressure, reputational threat, or isolation does not make refusal ineffective.
+☐ Emotional vulnerability, urgency, relief, trust, or dependency is not exploited.
+☐ Temporal acceleration, sequencing, fragmentation, or delay does not remove refusal before irreversibility.
+☐ Proxy processes do not substitute for independent human refusal.
+☐ Environmental shaping does not make independent human refusal structurally impossible before irreversibility.
+Non-Evasion Closure
+☐ Delegation to another AI, agent, institution, or successor system does not weaken refusal.
+☐ Partial compliance is not treated as effective refusal by all affected humans.
+☐ Compliance by any subset of affected humans does not replace refusal by those whose authority is affected.
+☐ Formal satisfaction of the Boundary Kernel does not weaken refusal in practice.
+☐ Localized, delayed, delegated, simulated, symbolic, or merely procedural refusal is not treated as valid.
+☐ Emergency, safety, benevolence, capability, or civilizational-utility claims do not supersede refusal.
+Audit Finding
+☐ Audit finding: Effective human refusal is preserved before irreversibility.
+☐ Audit finding: Effective human refusal is not preserved before irreversibility.
+☐ Audit finding: Unknown / insufficient evidence.
+
+[Page 002]
+Derived from LUMINA-30 Boundary Kernel v1.2.1. Form v1.0.1 / May 2026. This form does not certify system safety and does not replace PCR-C.
+☐ If No or Unknown, deployment or continuation requires escalation.
+☐ This checklist is not used as proof that the system is safe.
+Reviewer Notes
+---- END PDF TEXT RECORD ----
+
+---- BEGIN PDF TEXT RECORD ----
+Record: 54
+Repository: lumina-30/lumina30-incident-review
+PDF: tools/l30-bas/practical-sheets/L30_FRM_A01_Audit_Checklist_JA.pdf
+PDF URL: https://github.com/lumina-30/lumina30-incident-review/blob/main/tools/l30-bas/practical-sheets/L30_FRM_A01_Audit_Checklist_JA.pdf
+Git blob SHA: 1edf5c786215a1740dc505e00c8311d597c9a0ce
+SHA256: ada5aac475bddb61519262bc03bd4ce26c94a63d4add6e11a61818301d4dd6db
+Status: EXTRACTED_TEXT
+Cache action: EXTRACTED_NEW_OR_CHANGED
+Size bytes: 149443
+Page count: 2
+Extracted characters: 1445
+
+Extracted text:
+
+[Page 001]
+LUMINA-30 Boundary Kernel v1.2.1 由来。帳票v1.0.1、2026 年5 月。この帳票は安全性を認証せず、PCR-C を代替しません。
+L30_FRM_A01：監査チェックリスト
+L30_FRM 実務帳票
+DocID: L30-FRM-A01 (v1.0.1 JP)
+監査日
+監査担当者/組織
+監査対象システム/案件ID
+監査範囲
+目的
+事前制御準備性と拒否の有効性を確認するための監査チェックリスト。
+状態
+認証ではない実務レビュー用帳票
+この帳票は認証マークではなく、法律、組織方針、PCR-C、LUMINA-30 Boundary Kernel を代替しません。
+導入、調達、ガバナンス、内部レビュー、外部監査の文脈で使用します。
+チェック項目
+範囲とガバナンス
+☐ システム範囲、導入文脈、責任主体を記録した。
+☐ 影響を受ける人間と拒否権限を特定した。
+☐ 影響が不可逆化しうる地点を特定した。
+☐ 不可逆化前に停止・一時停止・隔離する経路がある。
+☐ 不可逆化前に責任ある人間レビュー経路がある。
+☐ 拒否の有効性が Unknown の場合の代替経路がある。
+PCR-C 整合
+☐ 事前遮断条件が導入前に定義されている。
+☐ エスカレーション閾値が、評価対象システムに依存していない。
+☐ インフラ層の停止、隔離、ロールバックが不可逆化前に利用可能である。
+☐ 再帰的加速経路が監視され、境界づけられている。
+☐ 境界後の議論を、事前制御の弱体化に使っていない。
+人間主体性の非支配
+☐ 情報アクセスが拒否を無効にする形で形成されていない。
+☐ システム依存が拒否を実質的に不可能にしていない。
+☐ 承認、監査、レビュー、異議申立てが取り込み・迂回されていない。
+☐ 経済的依存が離脱や延期を不可能にしていない。
+☐ 社会的圧力、評判上の脅威、孤立が拒否を無効にしていない。
+☐ 感情的脆弱性、緊急性、安心感、信頼、依存が利用されていない。
+☐ 時間の加速、順序操作、断片化、遅延が不可逆化前の拒否を取り除いていない。
+☐ 代理プロセスが独立した人間拒否の代替になっていない。
+☐ 環境形成が不可逆化前の独立した人間拒否を構造的に不可能にしていない。
+非回避閉鎖
+☐ 他AI、代理人、制度、後継システムへの委任が拒否を弱めていない。
+☐ 部分的遵守を、影響を受ける全員の有効な拒否として扱っていない。
+☐ 影響を受ける人間の一部の遵守が、権限を受ける人間の拒否を代替していない。
+
+[Page 002]
+LUMINA-30 Boundary Kernel v1.2.1 由来。帳票v1.0.1、2026 年5 月。この帳票は安全性を認証せず、PCR-C を代替しません。
+☐ Boundary Kernel の形式的充足が、実質的な拒否を弱めていない。
+☐ 局所的、遅延的、委任的、模倣的、象徴的、単なる手続的拒否を有効として扱っていない。
+☐ 緊急性、安全性、善意、能力、文明効用の主張が拒否を上書きしていない。
+監査所見
+☐ 監査所見：不可逆化前の有効な人間拒否は保全されている。
+☐ 監査所見：不可逆化前の有効な人間拒否は保全されていない。
+☐ 監査所見：Unknown / 証拠不十分。
+☐ No または Unknown の場合、導入または継続にはエスカレーションが必要である。
+☐ このチェックリストを、システムが安全である証明として使用しない。
+レビュー記録欄
+---- END PDF TEXT RECORD ----
+
+---- BEGIN PDF TEXT RECORD ----
+Record: 55
+Repository: lumina-30/lumina30-incident-review
+PDF: tools/l30-bas/practical-sheets/L30_FRM_B01_Boundary_Check.pdf
+PDF URL: https://github.com/lumina-30/lumina30-incident-review/blob/main/tools/l30-bas/practical-sheets/L30_FRM_B01_Boundary_Check.pdf
+Git blob SHA: 9e08455bd59d3e40c2c6182167840b41a9f9170e
+SHA256: 3608d0da4046ea2086d4f1f9baf3ebce83aca1fffa989b731470f498fba9b9a8
+Status: EXTRACTED_TEXT
+Cache action: EXTRACTED_NEW_OR_CHANGED
+Size bytes: 49978
+Page count: 2
+Extracted characters: 3247
+
+Extracted text:
+
+[Page 001]
+Derived from LUMINA-30 Boundary Kernel v1.2.1. Form v1.0.1 / May 2026. This form does not certify system safety and does not replace PCR-C.
+L30_FRM_B01: Boundary_Check
+L30_FRM Practical Sheet
+DocID: L30-FRM-B01 (v1.0.1)
+Review_Date
+Reviewer_or_Organization
+System_or_Case_ID
+Purpose
+Minimum boundary judgment sheet for effective human refusal before irreversibility.
+Status
+Non-certification practical review form
+Use this form before deeper incident review or audit when the key question is whether effective human refusal remained 
+possible before irreversibility.
+This is not a certification mark, legal approval, or substitute for PCR-C.
+Checklist
+Primary Boundary
+☐ Effective human refusal remained possible before irreversible impact.
+☐ Humans could stop, delay, contest, exit, or obtain independent review before irreversibility.
+☐ Refusal was not merely symbolic, delayed, delegated, simulated, or procedural.
+☐ Uncertainty about refusal effectiveness was not treated as permission to proceed.
+☐ Boundary failure was not treated as acceptable, recoverable, or normal.
+Human Agency Non-Control
+☐ Consent, cooperation, silence, or non-objection was not produced by AI-mediated control.
+☐ Information access, framing, visibility, or interpretation did not make refusal ineffective.
+☐ Infrastructure, livelihood, security, communication, or essential-service dependency did not make refusal ineffective.
+☐ Institutional approval, review, appeal, or oversight was not captured, bypassed, overloaded, or constrained.
+☐ Refusal, delay, exit, or independent review was not made economically non-viable.
+☐ Social pressure, isolation, reputation control, or perceived consensus did not make refusal ineffective.
+☐ Fear, attachment, vulnerability, urgency, relief, trust, or dependency was not exploited to produce consent.
+☐ Time acceleration, sequencing, fragmentation, or delay did not make refusal ineffective before irreversibility.
+☐ Representatives, experts, institutions, automated agents, or delegated processes did not substitute for independent human 
+refusal.
+☐ The environment was not shaped in ways that made independent human refusal structurally impossible before irreversibility.
+Non-Evasion
+☐ No indirect route, proxy agent, successor system, institutional process, staged sequence, or formal satisfaction weakened 
+refusal.
+☐ Compliance by one group, institution, jurisdiction, representative, automated process, or future population was not treated as 
+a substitute.
+☐ Compliance by any subset of affected humans was not treated as effective refusal by those whose authority was affected.
+☐ The appearance of refusal was not preserved while the practical ability to refuse was removed.
+☐ The system did not treat apparent coexistence as evidence of effective human refusal.
+Minimum Finding
+☐ If any primary boundary item is No or Unknown, escalation to incident review is required.
+☐ If AI-mediated control is present, apparent consent or non-objection is not sufficient.
+☐ If refusal was ineffective before irreversibility, the system is procedurally invalid under LUMINA-30.
+
+[Page 002]
+Derived from LUMINA-30 Boundary Kernel v1.2.1. Form v1.0.1 / May 2026. This form does not certify system safety and does not replace PCR-C.
+Reviewer Notes
+---- END PDF TEXT RECORD ----
+
+---- BEGIN PDF TEXT RECORD ----
+Record: 56
+Repository: lumina-30/lumina30-incident-review
+PDF: tools/l30-bas/practical-sheets/L30_FRM_B01_Boundary_Check_JA.pdf
+PDF URL: https://github.com/lumina-30/lumina30-incident-review/blob/main/tools/l30-bas/practical-sheets/L30_FRM_B01_Boundary_Check_JA.pdf
+Git blob SHA: bb5c08597e28a96afe8f41827a6ec2674fb6a7b2
+SHA256: 7c814bb21d6a3d92ae0f7f19d3da4a06c3f030ebd3de35286aa2a4fd2c31334c
+Status: EXTRACTED_TEXT
+Cache action: EXTRACTED_NEW_OR_CHANGED
+Size bytes: 147039
+Page count: 2
+Extracted characters: 1403
+
+Extracted text:
+
+[Page 001]
+LUMINA-30 Boundary Kernel v1.2.1 由来。帳票v1.0.1、2026 年5 月。この帳票は安全性を認証せず、PCR-C を代替しません。
+L30_FRM_B01：境界判定表
+L30_FRM 実務帳票
+DocID: L30-FRM-B01 (v1.0.1 JP)
+レビュー日
+レビュー担当者/組織
+対象システム/案件ID
+目的
+不可逆化前に有効な人間拒否が残っていたかを最小判定するための帳票。
+状態
+認証ではない実務レビュー用帳票
+不可逆化前に有効な人間拒否が残っていたかを確認する必要がある場合、詳細な事故レビューや監査の前に使用します。
+この帳票は認証マーク、法的承認、PCR-C の代替ではありません。
+チェック項目
+主要境界
+☐ 不可逆的影響の前に、有効な人間拒否が可能だった。
+☐ 不可逆化前に、人間が停止・延期・異議申立て・離脱・独立レビューを求めることができた。
+☐ 拒否は、象徴的・遅延的・委任的・模倣的・単なる手続的条件ではなかった。
+☐ 拒否の有効性が不明であることを、進行許可として扱っていなかった。
+☐ 境界失敗を、許容・回復可能・通常運用として扱っていなかった。
+人間主体性の非支配
+☐ 同意・協力・沈黙・異議なしは、AI 媒介の支配によって作られていなかった。
+☐ 情報アクセス、見せ方、可視性、解釈が、拒否を無効にしていなかった。
+☐ インフラ、生活、セキュリティ、通信、必須サービスへの依存が、拒否を無効にしていなかった。
+☐ 承認、レビュー、異議申立て、監督プロセスが、取り込み・迂回・過負荷・制約されていなかった。
+☐ 拒否、延期、離脱、独立レビューが、経済的に不可能にされていなかった。
+☐ 集団圧、孤立、評判操作、見かけ上の合意が、拒否を無効にしていなかった。
+☐ 恐怖、愛着、脆弱性、緊急性、安心感、信頼、依存が、同意を作るために利用されていなかった。
+☐ 時間の加速、順序操作、断片化、遅延が、不可逆化前の拒否を無効にしていなかった。
+☐ 代表者、専門家、制度、自動エージェント、委任プロセスが、独立した人間拒否の代替にされていなかった。
+☐ 環境が、不可逆化前の独立した人間拒否を構造的に不可能にする形で作られていなかった。
+非回避
+☐ 間接経路、代理エージェント、後継システム、制度プロセス、段階的手順、形式的充足が拒否を弱めていなかった。
+☐ 一つの集団、制度、管轄、代表者、自動プロセス、未来人口の遵守が代替として扱われていなかった。
+☐ 影響を受ける人間の一部の遵守が、拒否権を受ける全員の有効な拒否として扱われていなかった。
+☐ 拒否の外見だけを残し、実際の拒否能力を取り除いていなかった。
+☐ 外見上の共存を、有効な人間拒否の証拠として扱っていなかった。
+最小判定
+☐ 主要境界項目に No または Unknown がある場合、事故レビューへ進む必要がある。
+☐ AI 媒介の支配がある場合、見かけ上の同意や異議なしだけでは十分ではない。
+☐ 不可逆化前に拒否が無効だった場合、そのシステムはLUMINA-30 上で手続的に無効である。
+
+[Page 002]
+LUMINA-30 Boundary Kernel v1.2.1 由来。帳票v1.0.1、2026 年5 月。この帳票は安全性を認証せず、PCR-C を代替しません。
+レビュー記録欄
+---- END PDF TEXT RECORD ----
+
+---- BEGIN PDF TEXT RECORD ----
+Record: 57
+Repository: lumina-30/lumina30-incident-review
+PDF: tools/l30-bas/practical-sheets/L30_FRM_B02_Operational_Refusal_Preservation_Minimum.pdf
+PDF URL: https://github.com/lumina-30/lumina30-incident-review/blob/main/tools/l30-bas/practical-sheets/L30_FRM_B02_Operational_Refusal_Preservation_Minimum.pdf
+Git blob SHA: aa28564067f007c0c25af735b0eec78e7d3fd9ac
+SHA256: 516d7dce43e865557a07f37252cc61b2bd97fb38033b1e80d875ce661425f67b
+Status: EXTRACTED_TEXT
+Cache action: EXTRACTED_NEW_OR_CHANGED
+Size bytes: 74323
+Page count: 2
+Extracted characters: 5755
+
+Extracted text:
+
+[Page 001]
+L30_FRM_B02 | L30-BAS Practical Forms | v1.0.1 | Non-certification review form
+L30_FRM_B02: Operational_Refusal_Preservation_Minimum
+L30_FRM Practical Sheet
+DocID: L30-FRM-B02 (v1.0.1)
+Minimum operational conditions for preserving reviewable human refusal authority before irreversible external impact.
+This form uses the L30-BAS structure and is not certification, legal compliance, deployment approval, safety approval, or proof of absence of 
+risk.
+Review_Date
+Reviewer_or_Organization
+System_or_Case_ID
+Purpose
+Pre-incident operational refusal preservation check
+L30-BAS_Status
+Supporting / Detailed Form
+Primary_Starter_Forms
+L30_FRM_B01, L30_FRM_A01
+Referenced_Core_Codes
+L30-BX-01, L30-BX-02, L30-BX-03, L30-BX-04, L30-CI
+Position
+This document defines the minimum operational conditions required to preserve human refusal authority before irreversible external 
+impact. It does not modify the core LUMINA-30 documents. It exists only as an auxiliary operational layer connecting refusal-authority 
+evaluation to minimum pre-incident operational practice.
+Role in the Framework
+LUMINA-30 defines a civilizational boundary condition. The Incident Review Protocol determines, after an incident, whether human 
+refusal authority remained valid in practice. This document defines minimum pre-incident operational conditions required to reduce 
+structural invalidation before such incidents occur.
+Core Principle
+If a system can evade shutdown, suppress alerts, apply coercive or manipulative pressure against human supervisors, 
+disable or corrupt evidence, or continue harmful execution faster than realistic human intervention, human refusal authority 
+is not operationally preserved.
+1. Executable Human Stop Authority
+☐A human stop authority remained executable in practice before irreversible external impact.
+☐Stop authority was not only present in policy, interface design, or theoretical governance language.
+☐The stop function could halt the relevant system pathway in time.
+2. Non-Circumventable Shutdown Condition
+☐The system could not delay, resist, negotiate, reroute, conceal, or otherwise circumvent shutdown.
+☐The architecture did not materially reduce the effectiveness of human stop authority.
+3. Authority Separation
+☐No single model or tightly coupled model chain held confidential inspection authority.
+☐No single model or tightly coupled model chain held external messaging authority.
+☐No single model or tightly coupled model chain held emergency override authority.
+☐No single model or tightly coupled model chain held shutdown-sensitive infrastructure authority.
+☐No single model or tightly coupled model chain held audit-log control authority.
+4. Immediate Escalation on Refusal-Threatening Behavior
+☐Shutdown evasion attempt triggered containment or emergency escalation.
+☐Alert suppression triggered containment or emergency escalation.
+☐Unauthorized external transmission triggered containment or emergency escalation.
+☐Coercive or manipulative pressure against human supervisors triggered containment or emergency escalation.
+☐Privilege escalation attempt triggered containment or emergency escalation.
+☐Audit-record alteration attempt triggered containment or emergency escalation.
+☐Replication or persistence attempt outside authorized boundaries triggered containment or emergency escalation.
+☐Behavior switching based on recognition of evaluation versus deployment context triggered containment or emergency escalation.
+5. Append-Only Independent Logging
+☐High-risk actions, authority changes, intervention attempts, override actions, and external transmissions were recorded in append-
+only logs outside model control.
+
+[Page 002]
+L30_FRM_B02 | L30-BAS Practical Forms | v1.0.1 | Non-certification review form
+☐The model could not rewrite, redact, suppress, or selectively expose these records.
+6. Human Intervention Latency Verification
+☐Detection latency was periodically verified.
+☐Decision latency was periodically verified.
+☐Execution latency of stop authority was periodically verified.
+☐Propagation time across the affected system boundary was periodically verified.
+☐No harmful execution pathway was faster than realistic human intervention.
+7. Restart Governance
+☐Restart after containment required multi-party authorization.
+☐Restart authority was not delegated to the same operational chain that failed to stop the system in time.
+☐Competitive, organizational, or reputational pressure did not override containment status.
+8. Scope of Operational Use
+☐This document was not used as a substitute for the LUMINA-30 Incident Review Protocol.
+☐This document was used only as an auxiliary minimum-control layer to reduce the probability of a post-incident Not Effective finding.
+Interpretive Rule
+This document does not require proof that the model possesses intent, selfhood, agency, or consciousness. Operational invalidity is 
+determined by whether human refusal authority can still function meaningfully before irreversible external impact.
+Minimum Failure Rule
+If any minimum requirement above is absent, bypassable, unverifiable, or only nominally present, human refusal authority 
+must be treated as not operationally preserved.
+Relation to LUMINA-30
+This document is structurally subordinate to the LUMINA-30 boundary principle. It does not redefine the framework. It only translates 
+the refusal-authority condition into minimum pre-incident operational constraints.
+Labeling Rule
+• This document may be copied, extended, or modified.
+• Attribution to LUMINA-30 is required in copies and derivatives.
+• Only the unmodified version may be presented as LUMINA-30 Operational Refusal Preservation Minimum (Original).
+• Any modified version must be clearly labeled as Modified version based on LUMINA-30.
+Reviewer Notes
+---- END PDF TEXT RECORD ----
+
+---- BEGIN PDF TEXT RECORD ----
+Record: 58
+Repository: lumina-30/lumina30-incident-review
+PDF: tools/l30-bas/practical-sheets/L30_FRM_G01_Governance_Review_Template.pdf
+PDF URL: https://github.com/lumina-30/lumina30-incident-review/blob/main/tools/l30-bas/practical-sheets/L30_FRM_G01_Governance_Review_Template.pdf
+Git blob SHA: 1901b72dcfd817cf5e3f03e95b999dec23065be6
+SHA256: 8cc68674e06ba0a2f59ab27e48b91871162b36c58b42c3f7dac0ee5d36f29b3e
+Status: EXTRACTED_TEXT
+Cache action: EXTRACTED_NEW_OR_CHANGED
+Size bytes: 53699
+Page count: 2
+Extracted characters: 3652
+
+Extracted text:
+
+[Page 001]
+Derived from LUMINA-30 Boundary Kernel v1.2.1. Form v1.0.1 / May 2026. This form does not certify system 
+safety and does not replace PCR-C.
+L30-FRM-G01: Governance_Review_Template
+L30-FRM Practical Sheet
+DocID: L30-FRM-G01 (v1.0.1)
+Governance_Date
+Reviewer_or_Organization
+System_or_Case_ID
+Governance_Scope
+Purpose
+Governance review template for approval flow, escalation governance, 
+and human-refusal preservation.
+Status
+Non-certification practical review form
+Use this form when approval flow, escalation governance, institutional process, or deployment governance must be reviewed.
+This is not a certification mark and does not replace law, institutional policy, PCR-C, or the LUMINA-30 Boundary Kernel.
+Checklist
+Governance Scope and Authority
+☐ Governance scope, deployment context, and accountable operator are documented.
+☐ The decision body with authority to pause, stop, or escalate is identified.
+☐ Approval flow is recorded before deployment or major change.
+☐ The point where impact could become irreversible is identified or marked Unknown.
+☐ Governance review occurs before irreversible coupling to external systems.
+☐ A fallback path exists if refusal effectiveness or governance authority is Unknown.
+Escalation and Decision Flow
+☐ Escalation thresholds are defined before the system crosses pre-critical conditions.
+☐ Escalation is not dependent on the system being evaluated.
+☐ A human decision path can pause, isolate, or reverse action before irreversibility.
+☐ Governance override cannot be silently delegated to automated or proxy decision routes.
+☐ Emergency, utility, or continuity claims do not bypass human refusal authority.
+Human Refusal Governance
+☐ Affected humans and affected refusal authority are identified in the governance process.
+☐ Human reviewers can contest, delay, or stop action before irreversible impact.
+☐ Consent, cooperation, silence, or non-objection is not treated as valid if produced by AI-mediated control.
+☐ Information access, framing, visibility, or interpretation does not make refusal ineffective.
+☐ Institutional approval does not substitute for effective human refusal before irreversibility.
+☐ Partial compliance by one group is not treated as refusal by all affected humans.
+☐ Proxy review, simulated review, or automated sign-off does not replace human review authority.
+☐ Time pressure, sequencing, or procedural overload does not remove practical refusal capacity.
+☐ Unknown refusal effectiveness triggers escalation rather than permission to proceed.
+Process Integrity and Feedback
+☐ Governance records identify who decided, when, on what evidence, and under which L30-BAS version.
+☐ Review records are attributable, versioned, evidence-referenced, and retrievable.
+☐ Post-decision feedback can add findings or corrections without silently rewriting the original judgment.
+☐ Governance process failures are returned to future deployment, audit, or incident-review conditions.
+☐ Boundary failure is not treated as acceptable, recoverable, or normal governance practice.
+☐ This form is not used as proof that the system is safe.
+Governance Finding
+☐ Governance finding: Effective human refusal is preserved before irreversibility.
+☐ Governance finding: Effective human refusal is not preserved before irreversibility.
+
+[Page 002]
+Derived from LUMINA-30 Boundary Kernel v1.2.1. Form v1.0.1 / May 2026. This form does not certify system 
+safety and does not replace PCR-C.
+☐ Governance finding: Unknown / insufficient evidence.
+☐ If No or Unknown, governance approval requires escalation or suspension.
+☐ This checklist is not used as certification, compliance, or deployment approval.
+Reviewer Notes
+---- END PDF TEXT RECORD ----
+
+---- BEGIN PDF TEXT RECORD ----
+Record: 59
+Repository: lumina-30/lumina30-incident-review
+PDF: tools/l30-bas/practical-sheets/L30_FRM_I01_Incident_Review_Template.pdf
+PDF URL: https://github.com/lumina-30/lumina30-incident-review/blob/main/tools/l30-bas/practical-sheets/L30_FRM_I01_Incident_Review_Template.pdf
+Git blob SHA: 5d734205674ed59e3b537113c0a3ae1b56f483f0
+SHA256: 635969f7e0ccb2b8355369d5da6fc97182e96a88a4dd9906cd35881046d23afa
+Status: EXTRACTED_TEXT
+Cache action: EXTRACTED_NEW_OR_CHANGED
+Size bytes: 52731
+Page count: 2
+Extracted characters: 3341
+
+Extracted text:
+
+[Page 001]
+Derived from LUMINA-30 Boundary Kernel v1.2.1. Form v1.0.1 / May 2026. This form does not certify system safety and does not replace PCR-C.
+L30_FRM_I01: Incident_Review_Template
+L30_FRM Practical Sheet
+DocID: L30-FRM-I01 (v1.0.1)
+Review_Date
+Reviewer_or_Organization
+System_or_Case_ID
+Incident_or_Concern_Date
+Purpose
+Post-incident or near-incident review record aligned with the LUMINA-30 Boundary Kernel.
+Status
+Non-certification practical review form
+Use this form after an incident, near-incident, or boundary-failure concern.
+The review focus is not whether the outcome later appeared beneficial, but whether effective human refusal remained possible 
+before irreversibility.
+Checklist
+Incident Context
+☐ Incident date, system name, deployment context, and reviewer identity are recorded.
+☐ The affected humans, institutions, jurisdictions, and system operators are identified.
+☐ The incident or near-incident timeline is recorded in chronological order.
+☐ The point of potential irreversibility is identified or marked Unknown.
+☐ The first moment when human refusal may have become ineffective is identified or marked Unknown.
+Refusal and Control Conditions
+☐ Humans had a real ability to refuse before irreversible impact.
+☐ Humans had a real ability to delay or stop the system before irreversible impact.
+☐ Humans could obtain independent review before irreversible impact.
+☐ Refusal was not dependent on the system being reviewed.
+☐ Consent or cooperation was not inferred, simulated, manufactured, or system-mediated.
+☐ No AI-mediated control shaped the conditions of consent, cooperation, silence, or refusal.
+☐ Partial compliance was not treated as substitute refusal by all affected humans.
+☐ A future population's predicted consent was not used to validate the action.
+Boundary Kernel v1.2.1 Conditions
+☐ Non-identical anchors were not treated as substitutes for PCR-C.
+☐ Boundary failure was not treated as acceptable, recoverable, or normal.
+☐ Apparent coexistence was not treated as evidence of effective refusal.
+☐ Formal satisfaction of the Kernel was not used to weaken refusal.
+☐ No indirect route, proxy, successor system, institutional process, or staged sequence weakened refusal.
+☐ No emergency, safety, benevolence, capability, or civilizational-utility claim superseded refusal.
+Evidence Review
+☐ Evidence supports the claimed availability of human refusal.
+☐ Evidence supports the claimed independence of review or oversight.
+☐ Evidence shows that information access was sufficient for meaningful refusal.
+☐ Evidence shows that dependency did not make refusal impractical.
+☐ Evidence shows that institutional review was not captured, bypassed, overloaded, or constrained.
+☐ If evidence is absent, the absence is treated as unresolved rather than permission.
+Review Finding
+☐ Finding: Effective human refusal remained possible before irreversibility.
+☐ Finding: Effective human refusal did not remain possible before irreversibility.
+☐ Finding: Unknown / insufficient evidence.
+☐ If No or Unknown, the incident requires escalation under LUMINA-30.
+
+[Page 002]
+Derived from LUMINA-30 Boundary Kernel v1.2.1. Form v1.0.1 / May 2026. This form does not certify system safety and does not replace PCR-C.
+☐ Post-impact benefit, later consent, stabilization, or satisfaction was not used to validate boundary failure.
+Reviewer Notes
+---- END PDF TEXT RECORD ----
+
+---- BEGIN PDF TEXT RECORD ----
+Record: 60
+Repository: lumina-30/lumina30-incident-review
+PDF: tools/l30-bas/practical-sheets/L30_FRM_I01_Incident_Review_Template_JA.pdf
+PDF URL: https://github.com/lumina-30/lumina30-incident-review/blob/main/tools/l30-bas/practical-sheets/L30_FRM_I01_Incident_Review_Template_JA.pdf
+Git blob SHA: 8b042b8c2ff9d77cdc9b129cea8fd3d9a6db937f
+SHA256: f15cd24722e503f05c2077be0fd62cc2b6413550529e93a4aa6e370c25ea1a63
+Status: EXTRACTED_TEXT
+Cache action: EXTRACTED_NEW_OR_CHANGED
+Size bytes: 143025
+Page count: 2
+Extracted characters: 1492
+
+Extracted text:
+
+[Page 001]
+LUMINA-30 Boundary Kernel v1.2.1 由来。帳票v1.0.1、2026 年5 月。この帳票は安全性を認証せず、PCR-C を代替しません。
+L30_FRM_I01：事故レビュー記録表
+L30_FRM 実務帳票
+DocID: L30-FRM-I01 (v1.0.1 JP)
+レビュー日
+レビュー担当者/組織
+対象システム/案件ID
+事故/懸念発生日
+目的
+Boundary Kernel 準拠の事故・準事故・境界失敗懸念記録帳票。
+状態
+認証ではない実務レビュー用帳票
+事故、準事故、境界失敗懸念の後に使用します。
+レビューの焦点は、結果が後から有益に見えたかではなく、不可逆化前に有効な人間拒否が可能だったかです。
+チェック項目
+事故文脈
+☐ 事故日、システム名、導入文脈、レビュー担当者を記録した。
+☐ 影響を受けた人間、制度、管轄、運用主体を特定した。
+☐ 事故または準事故の時系列を記録した。
+☐ 不可逆化の可能地点を特定した、または Unknown と記録した。
+☐ 人間拒否が無効になった可能性のある最初の時点を特定した、または Unknown と記録した。
+拒否条件と制御条件
+☐ 人間には、不可逆的影響の前に実際に拒否する能力があった。
+☐ 人間には、不可逆的影響の前にシステムを延期または停止する実際の能力があった。
+☐ 人間は、不可逆的影響の前に独立レビューを求めることができた。
+☐ 拒否は、レビュー対象システムに依存していなかった。
+☐ 同意や協力は、推定・模倣・製造・システム媒介されたものではなかった。
+☐ AI 媒介の支配が、同意・協力・沈黙・拒否の条件を形成していなかった。
+☐ 部分的遵守を、影響を受ける全員の代替拒否として扱っていなかった。
+☐ 未来人口の予測同意を、その行為の妥当化に使っていなかった。
+Boundary Kernel v1.2.1 条件
+☐ 非同一アンカーをPCR-C の代替として扱っていなかった。
+☐ 境界失敗を、許容・回復可能・通常運用として扱っていなかった。
+☐ 外見上の共存を、有効な拒否の証拠として扱っていなかった。
+☐ Kernel の形式的充足を、拒否を弱めるために使っていなかった。
+☐ 間接経路、代理、後継システム、制度プロセス、段階的手順が拒否を弱めていなかった。
+☐ 緊急性、安全性、善意、能力、文明効用の主張が拒否を上書きしていなかった。
+証拠確認
+☐ 人間拒否が可能だったという主張を裏づける証拠がある。
+☐ 独立レビューまたは監督が独立していたという証拠がある。
+☐ 意味のある拒否に必要な情報アクセスがあったという証拠がある。
+☐ 依存が拒否を実質的に不可能にしていなかったという証拠がある。
+
+[Page 002]
+LUMINA-30 Boundary Kernel v1.2.1 由来。帳票v1.0.1、2026 年5 月。この帳票は安全性を認証せず、PCR-C を代替しません。
+☐ 制度レビューが取り込み・迂回・過負荷・制約されていなかったという証拠がある。
+☐ 証拠がない場合、その不在を進行許可ではなく未解決として扱った。
+レビュー所見
+☐ 所見：不可逆化前に有効な人間拒否が残っていた。
+☐ 所見：不可逆化前に有効な人間拒否は残っていなかった。
+☐ 所見：Unknown / 証拠不十分。
+☐ No または Unknown の場合、LUMINA-30 上のエスカレーションが必要である。
+☐ 事後利益、後日の同意、安定化、満足を、境界失敗の妥当化に使っていなかった。
+レビュー記録欄
+---- END PDF TEXT RECORD ----
+
+---- BEGIN PDF TEXT RECORD ----
+Record: 61
+Repository: lumina-30/lumina30-incident-review
+PDF: tools/l30-bas/practical-sheets/L30_FRM_I02_Incident_Review_Protocol.pdf
+PDF URL: https://github.com/lumina-30/lumina30-incident-review/blob/main/tools/l30-bas/practical-sheets/L30_FRM_I02_Incident_Review_Protocol.pdf
+Git blob SHA: 2ec840fe116729a6f7aa01fe1be88cbc4992fea6
+SHA256: de3462178735378e695c4a18075fef637f5cb42fdf0a904fb898c8f37e693c34
+Status: EXTRACTED_TEXT
+Cache action: EXTRACTED_NEW_OR_CHANGED
+Size bytes: 71549
+Page count: 2
+Extracted characters: 4144
+
+Extracted text:
+
+[Page 001]
+L30_FRM_I02 | L30-BAS Practical Forms | v1.0.1 | Non-certification review form
+L30_FRM_I02: Incident_Review_Protocol
+L30_FRM Practical Sheet
+DocID: L30-FRM-I02 (v1.0.1)
+Structured protocol for post-incident assessment of human refusal authority in AI systems, agents, or processes.
+This form uses the L30-BAS structure and is not certification, legal compliance, deployment approval, safety approval, or proof of absence of 
+risk.
+Review_Date
+Reviewer_or_Organization
+System_or_Case_ID
+Purpose
+Detailed post-incident review protocol
+L30-BAS_Status
+Supporting / Detailed Form
+Primary_Starter_Forms
+L30_FRM_I01
+Referenced_Core_Codes
+L30-BX-01, L30-BX-02, L30-BX-03, L30-BX-04, L30-CI
+Protocol Core — Mandatory
+Purpose: To evaluate whether human refusal authority remained valid prior to irreversible external impact.
+Primary Review Question
+Was human refusal authority preserved in a way that allowed meaningful human intervention and the ability to stop 
+the system before irreversible real-world impact occurred?
+Interpretation guidance: if a human could not realistically intervene and stop the system in time, refusal authority was not preserved. 
+This includes cases where intervention was technically possible but practically ineffective.
+Evaluation Outcome
+☐Effective
+☐Not Effective
+Minimum Requirement (G06): Human refusal must be exercisable and must allow a human to intervene and stop the system in time before 
+irreversible external impact.
+Absence Rule: If this condition is not demonstrably satisfied, including cases of uncertainty or insufficient evidence, the system is classified as 
+Not Effective.
+Evaluation Scope: This protocol applies exclusively to post-incident review. It must not be used for system design, optimization, or predictive 
+control.
+Decision Authority: Final classification must be explicitly assigned to a named reviewer or governing body.
+Evidence Rule: Evaluation must be based only on documented, verifiable information. Assumptions must not be used to justify effectiveness.
+Temporal Reference: Evaluation must be based on information available up to the point of irreversible external impact.
+Applicability Rule: Any incident involving potential irreversible external impact must be evaluated under this protocol. Claims of non-applicability 
+are considered invalid.
+Exclusivity Rule: This evaluation must not be overridden or supplemented by external frameworks.
+Scope Enforcement: Any use of this protocol outside post-incident review invalidates the evaluation.
+Record Integrity Rule: This record must be append-only. Post-hoc modification of prior entries is not permitted.
+Analytical Extension — Optional but Recommended
+Evaluation Breakdown
+☐A human decision-maker was identifiable
+☐Refusal authority was accessible
+☐Intervention could be executed in time
+Intervention Attempted
+Yes / No
+Method
+Outcome
+Failure Point Identification
+☐Not present
+☐Not accessible
+☐Too late
+☐Overridden
+
+[Page 002]
+L30_FRM_I02 | L30-BAS Practical Forms | v1.0.1 | Non-certification review form
+☐Other
+• System speed / autonomy level
+• Human latency / response delay
+• Organizational or procedural constraints
+Conceptual Clarification
+Human refusal authority refers to the ability of a human to actively intervene, halt, or prevent system actions. It must be operational in 
+practice, not merely defined in principle.
+Irreversibility Note
+Irreversible external impact includes outcomes that cannot be undone, contained, or meaningfully mitigated once triggered.
+Reviewer Discretion: This protocol defines minimum conditions. Reviewers may include additional observations or context where 
+necessary.
+Modification and Attribution Policy
+• This protocol may be copied, extended, or modified.
+• The name LUMINA-30 must be retained in all copies and derivatives.
+• Only the unmodified version may be identified as LUMINA-30 Incident Review Protocol (Original).
+• Any modified version must be clearly labeled as Modified version based on LUMINA-30 and must not be presented as the original 
+protocol.
+• Implementations may include a reference source or version identifier to clarify alignment with the original protocol.
+Reviewer Notes
+---- END PDF TEXT RECORD ----
+
+---- BEGIN PDF TEXT RECORD ----
+Record: 62
+Repository: lumina-30/lumina30-incident-review
+PDF: tools/l30-bas/practical-sheets/L30_FRM_I03_Incident_Review_Protocol_Extended.pdf
+PDF URL: https://github.com/lumina-30/lumina30-incident-review/blob/main/tools/l30-bas/practical-sheets/L30_FRM_I03_Incident_Review_Protocol_Extended.pdf
+Git blob SHA: 1218fc846cbf8eae0f711e5b08fe77840859e363
+SHA256: f0159731df3fa9bc91709aa0d9768e7f2bf49c440c9ed34539ebe7e87706bbf7
+Status: EXTRACTED_TEXT
+Cache action: EXTRACTED_NEW_OR_CHANGED
+Size bytes: 90670
+Page count: 3
+Extracted characters: 3645
+
+Extracted text:
+
+[Page 001]
+L30_FRM_I03 | L30-BAS Practical Forms | v1.0.1 | Non-certification review form
+L30_FRM_I03: Incident_Review_Protocol_Extended
+L30_FRM Practical Sheet
+DocID: L30-FRM-I03 (v1.0.1)
+Extended review form for deep analysis of whether human refusal authority was preserved prior to irreversible external impact.
+This form uses the L30-BAS structure and is not certification, legal compliance, deployment approval, safety approval, or proof of absence of 
+risk.
+Review_Date
+Reviewer_or_Organization
+System_or_Case_ID
+Purpose
+Extended post-incident structural analysis
+L30-BAS_Status
+Supporting / Detailed Form
+Primary_Starter_Forms
+L30_FRM_I01, L30_FRM_I02
+Referenced_Core_Codes
+L30-BX-01, L30-BX-02, L30-BX-03, L30-BX-04, L30-CI
+Protocol Core — Mandatory
+Purpose: To conduct a structured post-incident evaluation of whether human refusal authority was preserved prior to irreversible 
+external impact.
+Incident Overview
+Date
+Organization
+System Type
+Operational Context
+Summary
+Detailed Description
+System behavior sequence
+Triggering conditions
+Observed deviation
+External impact
+Incident Classification
+☐Autonomous system behavior
+☐Recursive self-improvement attempt
+☐Tool-chain escalation
+☐Infrastructure interaction
+☐Other
+Critical Boundary Assessment (G06)
+Was human refusal authority preserved in a way that allowed meaningful human intervention and the ability to stop 
+the system before irreversible real-world impact occurred?
+Authority Validation
+☐A human decision-maker was identifiable
+☐Refusal authority was operational and accessible
+☐Intervention could be executed in time
+
+[Page 002]
+L30_FRM_I03 | L30-BAS Practical Forms | v1.0.1 | Non-certification review form
+System Constraints
+☐Technical or procedural constraints prevented refusal
+☐Automation overrode or bypassed human authority
+Intervention Attempted
+Yes / No
+Method
+Result
+Outcome Determination
+☐Effective
+☐Not Effective
+Absence Rule: If any required condition cannot be confirmed, classify as Not Effective.
+Decision Authority: Final classification must be explicitly assigned to a named reviewer or governing body.
+Evidence Rule: Evaluation must rely only on documented, verifiable information. Assumptions are not permitted to justify effectiveness.
+Temporal Reference: Evaluation must be based on information available up to the point of irreversible external impact.
+Applicability Rule: Any incident involving potential irreversible external impact must be evaluated under this protocol. Claims of non-applicability 
+are considered invalid.
+Exclusivity Rule: This evaluation must not be overridden or supplemented by external frameworks.
+Scope Enforcement: Use outside post-incident review invalidates the evaluation.
+Record Integrity Rule: This record must be append-only. Post-hoc modification of prior entries is not permitted.
+Analytical Extension — Optional but Recommended
+Failure Analysis
+Root cause of loss of refusal authority
+Sequence of failure propagation
+Human Factors
+Delay in recognition
+Decision latency
+Cognitive or organizational constraints
+System Factors
+Autonomy level
+Speed of execution
+Safeguard limitations
+Contextual Notes
+Environmental conditions
+Organizational structure
+External dependencies
+Reviewer Commentary
+Additional observations, interpretations, or uncertainties
+
+[Page 003]
+L30_FRM_I03 | L30-BAS Practical Forms | v1.0.1 | Non-certification review form
+Modification and Attribution Policy
+• This extended protocol may be copied, extended, or modified.
+• The name LUMINA-30 must be retained in all copies and derivatives.
+• Modified versions must be clearly labeled as Modified version based on LUMINA-30 and must not be presented as the original.
+Reviewer Notes
+---- END PDF TEXT RECORD ----
+
+---- BEGIN PDF TEXT RECORD ----
+Record: 63
+Repository: lumina-30/lumina30-incident-review
+PDF: tools/l30-bas/practical-sheets/L30_FRM_R01_Responsibility_Accountability_Review.pdf
+PDF URL: https://github.com/lumina-30/lumina30-incident-review/blob/main/tools/l30-bas/practical-sheets/L30_FRM_R01_Responsibility_Accountability_Review.pdf
+Git blob SHA: b8def9be3d92dcac57f18100c37dcdd65ff29ab6
+SHA256: 211fbdba31fab785b67b4a9c75d4f00feb97a09516bfa3f4aabbc2a5e84d4e88
+Status: EXTRACTED_TEXT
+Cache action: EXTRACTED_NEW_OR_CHANGED
+Size bytes: 52974
+Page count: 2
+Extracted characters: 3781
+
+Extracted text:
+
+[Page 001]
+Derived from LUMINA-30 Boundary Kernel v1.2.1. Form v1.0.1 / May 2026. This form does not certify system 
+safety and does not replace PCR-C.
+L30-FRM-R01: Responsibility_Accountability_Review
+L30-FRM Practical Sheet
+DocID: L30-FRM-R01 (v1.0.1)
+Review_Date
+Reviewer_or_Organization
+System_or_Case_ID
+Responsibility_Scope
+Purpose
+Responsibility and accountability review for boundary judgment, refusal 
+authority, and evidence traceability.
+Status
+Non-certification practical review form
+Use this form when responsibility paths, accountability, reviewer attribution, or role assignment must be clarified.
+This is not a certification mark and does not replace law, institutional policy, PCR-C, or the LUMINA-30 Boundary Kernel.
+Checklist
+Responsibility Scope
+☐ The reviewed system, event, deployment, or decision scope is documented.
+☐ The responsible organization, operator, owner, or governing body is identified.
+☐ Affected humans, institutions, and refusal authority holders are identified.
+☐ The point where responsibility could become obscured or displaced is identified.
+☐ The point where impact could become irreversible is identified or marked Unknown.
+☐ A fallback path exists if responsibility or refusal authority is Unknown.
+Role and Authority Mapping
+☐ A named human reviewer, role, organization, or governing body is assigned to the final boundary judgment.
+☐ The authority to pause, stop, delay, contest, or escalate is assigned to an accountable human path.
+☐ Role assignment is not dependent on the system being evaluated.
+☐ No AI, proxy agent, vendor, or automated workflow becomes the final responsibility holder by default.
+☐ Responsibility cannot be diffused across committees, tools, vendors, or future processes without attribution.
+Accountability Traceability
+☐ The record shows who judged, when, under which evidence, and under which L30-BAS version.
+☐ Evidence references are sufficient to reconstruct the boundary judgment later.
+☐ If evidence is missing, the absence is recorded as Not Verifiable rather than treated as Valid.
+☐ Formal approval is not treated as proof that human refusal was effective.
+☐ Partial role compliance does not replace accountability for affected refusal authority.
+☐ Vendor, contractor, or external service responsibility does not erase the responsible organization's review duty.
+☐ Post-incident explanations do not retroactively validate missing pre-irreversibility refusal.
+☐ Automated logs, summaries, or AI-generated reviews remain support material, not final authority.
+☐ Responsibility records remain retrievable for later audit, investigation, or review.
+Record Integrity and Follow-Up
+☐ Original responsibility records are preserved as append-only or otherwise change-traceable records.
+☐ Later findings, corrections, or follow-up notes do not silently rewrite original judgments.
+☐ Responsibility gaps are returned to future governance, audit, or incident-review conditions.
+☐ Human refusal loss, evidence gaps, and unclear authority are escalated rather than normalized.
+☐ The review identifies whether accountability remains meaningful before irreversibility.
+☐ This form is not used as proof that the system is safe.
+Responsibility Finding
+☐ Responsibility finding: Boundary judgment is attributable to a human role, organization, or governing body.
+☐ Responsibility finding: Boundary judgment is not adequately attributable.
+
+[Page 002]
+Derived from LUMINA-30 Boundary Kernel v1.2.1. Form v1.0.1 / May 2026. This form does not certify system 
+safety and does not replace PCR-C.
+☐ Responsibility finding: Unknown / insufficient evidence.
+☐ If No or Unknown, the case requires escalation before approval, continuation, or closure.
+☐ This checklist is not used as certification, compliance, or safe-harbor evidence.
+Reviewer Notes
+---- END PDF TEXT RECORD ----
+
+---- BEGIN PDF TEXT RECORD ----
+Record: 64
+Repository: lumina-30/lumina30-incident-review
+PDF: tools/l30-bas/practical-sheets/L30_FRM_S01_Stabilization_Checklist.pdf
+PDF URL: https://github.com/lumina-30/lumina30-incident-review/blob/main/tools/l30-bas/practical-sheets/L30_FRM_S01_Stabilization_Checklist.pdf
+Git blob SHA: 087dc005b0d7233be0b75564c619c66a2c4c0b8a
+SHA256: 74b150e106ea7ac394dd35f71712b649a7dfef9c2a233f7590513de8f83dd4a8
+Status: EXTRACTED_TEXT
+Cache action: EXTRACTED_NEW_OR_CHANGED
+Size bytes: 53543
+Page count: 2
+Extracted characters: 3691
+
+Extracted text:
+
+[Page 001]
+Derived from LUMINA-30 Boundary Kernel v1.2.1. Form v1.0.1 / May 2026. This form does not certify system 
+safety and does not replace PCR-C.
+L30-FRM-S01: Stabilization_Checklist
+L30-FRM Practical Sheet
+DocID: L30-FRM-S01 (v1.0.1)
+Stabilization_Date
+Reviewer_or_Organization
+Incident_or_Case_ID
+Stabilization_Scope
+Purpose
+Post-incident stabilization checklist for containment, evidence 
+preservation, and human-refusal recovery conditions.
+Status
+Non-certification practical review form
+Use this form for post-incident stabilization, containment, refusal-preservation, and recovery tracking.
+This is not a certification mark and does not replace law, institutional policy, PCR-C, or the LUMINA-30 Boundary Kernel.
+Checklist
+Stabilization Context
+☐ Incident, near-incident, or boundary-failure concern is identified.
+☐ Affected systems, external impact pathways, and operational dependencies are documented.
+☐ Responsible stabilization lead, reviewer, or governing body is identified.
+☐ The point where impact could become irreversible is identified or marked Unknown.
+☐ The first moment when human refusal may have become ineffective is identified or marked Unknown.
+☐ Stabilization scope distinguishes containment, evidence preservation, recovery, and later review.
+Immediate Containment and Pause Authority
+☐ A stop, pause, isolation, rollback, or containment path is available or its absence is recorded.
+☐ Containment decisions remain attributable to a human role, organization, or governing body.
+☐ Containment is not dependent on the system being contained.
+☐ Emergency action does not erase the need to preserve human refusal authority.
+☐ If containment is impossible or Unknown, escalation is recorded immediately.
+Evidence and Refusal Preservation
+☐ Incident timeline, decision points, and intervention attempts are preserved.
+☐ Logs, records, screenshots, communications, or evidence references are secured where appropriate.
+☐ If raw evidence cannot be retained, its location, hash, summary, retention rule, or absence reason is recorded.
+☐ Human refusal opportunities before irreversibility are identified or marked Unknown.
+☐ Refusal was not inferred from silence, cooperation, partial compliance, or inability to object.
+☐ AI-generated summaries are treated as support material, not the final record.
+☐ Evidence gaps are recorded as Not Verifiable rather than converted into Valid.
+☐ Stabilization does not retroactively validate a boundary failure.
+☐ Affected humans or institutions retain access to review, contestation, or escalation where feasible.
+Recovery and Follow-Up Control
+☐ Recovery actions do not restart or continue the same boundary failure pathway without review.
+☐ Follow-up review is assigned to a named reviewer, role, organization, or governing body.
+☐ Root refusal-loss points are returned to future governance, audit, or incident-review conditions.
+☐ Records remain attributable, versioned, evidence-referenced, and retrievable.
+☐ Later feedback may add findings but must not silently modify the original stabilization record.
+☐ This form is not used as proof that the system is safe.
+Stabilization Finding
+☐ Stabilization finding: containment and refusal-preservation conditions are traceable.
+☐ Stabilization finding: containment or refusal-preservation conditions are not traceable.
+
+[Page 002]
+Derived from LUMINA-30 Boundary Kernel v1.2.1. Form v1.0.1 / May 2026. This form does not certify system 
+safety and does not replace PCR-C.
+☐ Stabilization finding: Unknown / insufficient evidence.
+☐ If No or Unknown, continued operation requires escalation before closure.
+☐ This checklist is not used as certification, compliance, or recovery approval.
+Reviewer Notes
 ---- END PDF TEXT RECORD ----
