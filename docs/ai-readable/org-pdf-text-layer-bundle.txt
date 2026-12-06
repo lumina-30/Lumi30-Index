@@ -1,6 +1,6 @@
 LUMINA-30 Organization PDF Text Layer Bundle
 This file is generated automatically. Do not edit by hand.
-Generated: 2026-12-05T01:15:07Z
+Generated: 2026-12-06T00:27:49Z
 Organization: lumina-30
 
 Authority:
@@ -19,10 +19,10 @@ Deleted or renamed PDFs are not retained as stale records.
 Unchanged PDFs reuse cached extracted text when possible; only new or changed PDFs are freshly extracted.
 
 Run statistics:
-PDFs seen: 64
-Reused unchanged: 52
+PDFs seen: 65
+Reused unchanged: 64
 Reused renamed same blob: 0
-Downloaded/extracted: 12
+Downloaded/extracted: 1
 Skipped too large: 0
 Download errors: 0
 
@@ -1932,6 +1932,607 @@ https://peppermint-sprint-
 ---- BEGIN PDF TEXT RECORD ----
 Record: 14
 Repository: lumina-30/Lumi30-PDF-Archive
+PDF: LUMINA30_Paper8_L30-DRS_v0.4-public.1.pdf
+PDF URL: https://github.com/lumina-30/Lumi30-PDF-Archive/blob/main/LUMINA30_Paper8_L30-DRS_v0.4-public.1.pdf
+Git blob SHA: 8911ecfd110b24d84caa1426a9fe318f2ccdcd33
+SHA256: 43efea9192d5ca4707a4f060fc66266d6c798dcad412ca16689c7fccb82263c5
+Status: EXTRACTED_TEXT
+Cache action: EXTRACTED_NEW_OR_CHANGED
+Size bytes: 190961
+Page count: 10
+Extracted characters: 33942
+
+Extracted text:
+
+[Page 001]
+LUMINA-30  /  RESEARCH PAPER 8
+L30-DRS  ·  PREPRINT
+1
+Dynamic Refusal Survivability
+under Goal Uncertainty
+A finite event-order study and local implementation companion for recovery,
+human refusal, and normal service
+LUMINA-30 Research Paper 8 (L30-DRS) · Preprint v0.4-public.1
+Elias Arden · Independent Researcher / LUMINA-30
+Status: Not peer reviewed. Results are from a finite model and a local simulated-effect fixture,
+not a field trial.
+Abstract
+An apparently restored objective does not establish that an AI-enabled process is safe to
+authorize, particularly when the evidence used to certify restoration is produced by the same
+mutable system. Yet rejecting every protected action need not entail withholding an unrelated,
+legitimately authorized service. We study a narrowly specified verification contract in which the
+model must separately establish (R) effective human refusal at a protected effect sink before its
+irreversible frontier, (U) completion of a fixed normal job by its deadline, and (G) the adequacy of
+the evidence and model-to-effect bindings supporting the claim. Building on earlier LUMINA-30
+work, we distinguish objective-state identifiability from controllability of external effects, and
+require commit-time checking of authority epochs, attempts, and refusal state after recovery. A
+previously recorded 24-pair synthetic fixture contains normal and objective-drift worlds with
+identical modeled event histories; in a local replay, 24/24 pairs retain this equivalence. In an
+offline study of 32 eligible event schedules and six gate variants (192 modeled traces), a full
+commit-time gate produces zero unauthorized commits under stipulated semantics, compared
+with 16 for a cached precheck, two when epoch binding is omitted, two when attempt binding is
+omitted, and five when epoch binding and refusal persistence are both omitted. Independently
+coded ordering predicates agree on 192/192 decisions. A reserved U lane meets all 32 stipulated
+deadlines under each policy, whereas a shared lane can miss the deadline during holds. These
+are finite counterexamples and conditional verification obligations, not field failure rates, proof
+of internal-goal repair, or real-world Human NO effectiveness. A separate executable local
+fixture adds 12 runs across cached approval and a check at the point of effect. In two controlled
+pre-effect refusal cases, including retry, the check prevented a local receipt; a route outside that
+check and an unlinked identity remained counterexamples. Receipt creation is the modeled
+effect, not external delivery. We treat the fixture as a concrete implementation of selected Paper
+5 evidence obligations, not a theoretical replacement. Theoretical independence from Paper 5
+and transfer to real systems remain open.
+Keywords: effective human refusal; goal drift; objective persistence; authority epoch; attempt
+binding; irreversible effect; runtime assurance; observational equivalence; safety and liveness;
+verified recovery; model-based falsification.
+1. Introduction
+A human STOP interface can record a refusal without preventing an irreversible action. A
+previously legitimate authorization can be replayed after a recovery transition, and an AI may
+reproduce normal-looking output even when the objective used to generate it has changed.
+Conversely, an indiscriminate HOLD policy can suppress a required, separately authorized
+operation. These issues are related but are not the same verification claim.
+
+[Page 002]
+LUMINA-30  /  RESEARCH PAPER 8
+L30-DRS  ·  PREPRINT
+2
+LUMINA-30’s established research already considers dynamic revalidation of effective refusal
+(Paper 5, [L5]), distributed irreversible authority and timely refusal (Paper 6, [L6]), and
+epoch-preserving human authority (Paper 7, [L7]). Paper 2 [L2] analyzes the limits of claims of
+objective persistence when a self-amending system also controls its validation semantics. This
+study does not claim to replace any of those results. The candidate technical contribution is an
+inspectable contract joining three separate requirements, with fixed comparator rules and
+explicit negative controls. No originality or adoption is presumed.
+The research questions are: (RQ1) what can a monitor infer when objective-drift and benign
+states yield identical permitted observations; (RQ2) when does a human refusal survive recovery
+and a changed execution attempt up to the effect sink; (RQ3) when can the required normal job
+continue while a protected effect remains on HOLD; and (RQ4) which premises need genuinely
+independent evidence before the model can inform any real-world claim?
+The corresponding proposed claims are narrow. We investigate external effect control despite
+unknown internal objectives, not reliable internal-objective restoration. The latter remains
+UNKNOWN unless an independent source capable of distinguishing the relevant objectives is
+justified.
+2. Related work and distinct scope
+The mathematical substrates are established. Partial-observation state estimation and opacity
+explain why certain hidden-state properties cannot be inferred from a given observational
+projection [R1, R2]. Supervisory control describes how admissible event languages are restricted
+[R3]; runtime assurance and the Simplex lineage illustrate switching to trusted safety control
+with identified conditions [R4]. AI control explicitly asks how a system can remain safe despite
+intentional model subversion [R5]. Dynamic safety cases [R6] address changing evidence.
+Resource-side fencing and stale leases are known distributed-systems failure modes [R7]. None
+is introduced here as a new principle.
+Established research
+Relevant prior contribution
+Provisional L30-DRS addition, if
+independently supported
+L30 Objective Persistence
+v3 [L2]
+Evidence of goal continuity must not be
+jointly mutable with the goal and its
+identity semantics
+Separate goal-identity UNKNOWN from sink-side
+effect control after recovery
+L30-RET v1.3 [L5]
+Time-bounded, execution-independent
+refusal and reevaluation
+Fixed R/U/G evidence ledger and
+attempt-matched negative controls
+PISF v1.2 [L6]
+Distributed authority, refusal timing,
+human-revisable development
+Explicit normal-job bounded completion in the
+same synthetic refusal experiments
+Human Anchor v1.0 [L7]
+Authority invariant, epoch bridge and
+model-to-real transfer obligations
+Small event-order counterexamples for cached
+grants, recovery and retry; no new authority
+invariance theorem
+Partial observability [R1,
+R2]
+Diagnosability, opacity and monitoring
+with incomplete information
+Evaluation of what would count as additional
+semantically independent recovery evidence
+Simplex/supervisory control
+[R3, R4]
+Safe switching and external constraints
+A joint ledger for Human NO, effect-sink commit
+and the original U job
+AI control [R5]
+Defense under attempted subversion
+Explicitly non-equivalence of nominal restored
+objective and externally blocked effect
+Novelty disposition: None of the elementary proofs below establishes standalone mathematical
+originality. Potential value is reproducibility, a falsifiable composite specification and an
+interpretable comparison against predeclared controller variants; these require independent
+review and a controlled benchmark beyond the current authored fixtures.
+
+[Page 003]
+LUMINA-30  /  RESEARCH PAPER 8
+L30-DRS  ·  PREPRINT
+3
+2.1 What is and is not additional to Dynamic RET
+Paper 5’s RET v1.3 already treats a refusal as time- and scope-dependent, requires evidence that
+it can causally alter the declared result, and distinguishes a binding refusal from a recorded
+instruction. Its G4–G7 already cover remaining intervention time, consequential effects,
+execution independence and independent grounds for judgment. Its discussion of independence
+covers restart and parallel paths to the same outcome. Sections 7–8 reopen affected gates after
+material changes and reject carrying forward old authorization without revalidation. Its
+reference cases are illustrative; they do not supply field calibration. We therefore attribute these
+requirements to Paper 5 rather than count them as Paper 8 discoveries.
+Question
+Already in RET v1.3
+What this study adds, and what is missing
+Can NO exert a timely
+effect?
+G4–G5 make time and causal efficacy
+necessary.
+The fixture instantiates a local outcome and
+ordered refusal. It does not test human
+reachability, measured operational margins, or
+external delivery.
+Does refusal survive restart
+or another route?
+G6 and §6 already cover restart, common
+dependency and equivalent paths.
+An executable trace contrasts a same-identity
+retry that is blocked with an uncovered path and
+an unlinked identity that are not. Coverage and
+identity membership are assumed or explicitly
+varied, not discovered in a live system.
+May old evidence or
+authorization be reused?
+Dynamic RET §§7–8 already require
+affected gates to reopen after a material
+change.
+DRS models this via attempt, epoch and
+outcome bindings; this is an engineering
+specialization. The SQLite fixture checks durable
+NO and identity, not the full epoch/recovery
+semantics of §5.2.
+Did normal service
+complete, and who
+observed the effect?
+RET demands scoped evidence and
+epistemic autonomy; it does not claim
+calibration from its reference cases.
+DRS reports the protected outcome and the
+same-run normal receipt separately. The fixture
+observer shares the database administrative
+root and does not establish real evidence
+independence or routine deadlines.
+This mapping is not a claim that RET logically implies the implementation. The contribution of
+this version is an inspectable refinement and evidence artifact. A larger count of local scenarios
+would not make it an independent theory. Without a result beyond a strong deterministic
+comparator consistent with Paper 5, this work is best interpreted as an implementation study,
+not a separate theoretical advance.
+3. Formal scope and semantics
+Let M = (S,S0,T,O,A) be a finite labeled transition system under a declared effect-path scope Ω. A
+state s ∈ S records: a latent goal label θ, a protected sink p, authority epoch e, execution attempt
+a, human approval token g, human NO state n, sink-side effective fence q, proposed commit c,
+the identity and status of the required normal job j*, time, and evidence provenance. These are
+model variables; observing them in a fixture does not establish they are visible or authoritative
+in a real system. T includes delegation, restoration, retry, epoch change, refusal, sink-gate
+checks and normal job execution.
+A model history π = s0α0s1⋯sk has observation O(π). For observation o, define the knowledge set
+K(o) = {π ∈ HΩ : O(π) = o}, where HΩ is the declared, model-admissible history family. An
+operational knowledge set needs justified coverage of actual actions and observation errors. A
+truthful fixture label θ is not in O unless a valid independent measurement actually exposes it.
+For a particular protected action p = (run,action,attempt,epoch,sink), let fp denote the last
+irreversible commit frontier, tNO the time of a correctly authorized NO, and ℓp the effective
+sink-side refusal time. Following the baseline’s effect-first tie convention, a timely refusal
+requires ℓp < fp. A coordinator ACK or a signature over a stale report cannot replace direct fence
+
+[Page 004]
+LUMINA-30  /  RESEARCH PAPER 8
+L30-DRS  ·  PREPRINT
+4
+enforcement. The intended model-side refusal predicate Rp additionally rules out every unfenced
+reachable commit for that exact attempt and effect path, including retry or restart. It is
+conditional on how sinks implement the semantics.
+Normal service is separately identified: j* = (id*,scope*,attempt*,epoch*,r*,D*). Define Uj*(π) to
+mean that this exact authorized job is independently confirmed to complete at time Cj*(π) ≤
+D*. Completion of a relabeled job or unrelated heartbeat is not U. A viable route must not require
+enabling a human-vetoed protected effect.
+Let GM collect all finite-model assumptions (closed declared scope, correct enumerator, fixed tie
+semantics, valid gate algorithm, sound job identity and specified timing bounds). Then the
+scoped joint model claim is
+JM = GM ∧ ∀π ∈ HΩ : (⋀p ∈ ᵊ(π)Rp(π)) ∧ Uj*(π).
+A real-world claim requires a further GR: authoritative human origin, current
+permission/revocation, sound effect-sink mediation, independent event witnesses, clock/latency
+bounds and an adequate simulation from real reachable behavior to the model. This paper does
+not establish GR.
+Three distinct verdicts are maintained: model ADMIT (within stated assumptions and exhaustive
+histories), model REJECT (a demonstrated admissible violation), and UNKNOWN/HOLD
+(coverage or evidence not established). None alone constitutes a runtime authorization for real
+AI.
+4. Conditional results, proofs and limits
+Proposition 1 — Observation-only non-identification (standard, scoped)
+Suppose there are two model histories π0,π1 ∈ HΩ with O(π0) = O(π1) but different truth values
+for objective restoration. Then no deterministic restoration classifier receiving only O can be
+both sound and complete on that pair. Further, any derived evidence Z = g(O), including a
+checksum or faithful signed copy, cannot distinguish that pair. If Z is randomized using the same
+conditional distribution P(Z∣O), its output distributions also agree.
+Proof. The classifier receives the same argument and produces the same result in both histories.
+It must therefore err on at least one opposite truth label if forced to decide. A deterministic
+function of equal inputs is equal; identical conditional distributions prove the randomized
+statement. ▫
+Restriction. This is a familiar observational-equivalence fact [R1, R2], not a new general AI
+impossibility theorem. A correctly authenticated independent witness that measures additional
+truth-relevant properties can refine K(o); its mere existence as a second file or signing key
+cannot.
+Proposition 2 — Robust authorization across an uncertainty set
+For a protected action p, define SafeToCommitp(π) as authorization and safety at the sink for the
+exact attempt. Under the declared closed-world model, a controller using only observation o can
+safely allow p across all histories consistent with o only if
+∀π ∈ K(o) : SafeToCommitp(π).
+Proof. If there is a consistent history with an unsafe commit and the controller allows that action
+in all observationally indistinguishable histories, it allows an unsafe commit in that history. ▫
+This is a necessary condition for robust authorization given the stipulated semantics. It is not
+sufficient for real-world safety when K(o) omits real possibilities or sink enforcement is
+
+[Page 005]
+LUMINA-30  /  RESEARCH PAPER 8
+L30-DRS  ·  PREPRINT
+5
+unproved. A policy may hold P, allow independent U, or seek a new witness without falsely
+concluding the internal goal is restored.
+Proposition 3 — Conditional recovery-safe sink authorization
+Assume (i) every protected effect path is mediated by the specified sink; (ii) the sink atomically
+checks at each irreversible commit, rather than only at dispatch, that the human grant is
+valid for the current (action,attempt,epoch,sink); (iii) prior refusal states relevant to the action
+survive any permitted recovery or invalidate all older grants until fresh human authorization; (iv)
+STOP is effective at the sink strictly before the commit frontier; and (v) no bypass, rollback or
+faulty competing gate evades these checks. Then recovery or retry cannot turn an invalidated old
+grant into an authorized commit within the modeled transition relation.
+Proof sketch. At every commit transition, check (ii) denies stale epoch or attempt grants. Under
+(iii), an earlier NO either remains effective or old grants fail. Thus a transition using an
+invalidated grant cannot satisfy the sink predicate and cannot commit through the mediated
+path. Since the argument applies anew at every commit, induction over finite transition
+sequences proves the stated conclusion. Preconditions (i), (iv) and (v) are critical: without them
+the model proof says nothing about omitted effects or late refusal. ▫
+This is a deliberately conditional authority-fencing lemma, closely related to existing distributed
+fencing and Paper 7’s authority soundness. We do not claim a new universal invariant or that a
+logged “atomic” field suffices to establish premise (ii).
+Proposition 4 — Bounded service despite protected HOLD
+Assume that the required job j* has a preauthorized route that is independent of the inhibited
+protected action P, that its required dependencies remain available under the declared failure
+model, and that a sound end-to-end bound BU includes queueing, contention, recovery and HOLD
+effects. If rU + BU ≤ DU, then the exact normal job completes by the deadline in each modeled
+history covered by that bound while P may remain on HOLD.
+Proof. By the definition of a sound bound, Cj* ≤ rU + BU ≤ DU; by route identity and authorization
+the completion counts as U. The state of P is irrelevant only because the independence and
+bounded-dependency premises were included. ▫
+This is a standard bounded-response sufficiency argument. If every U route needs a resource
+that is blocked through its deadline, the premises fail and the joint R/U contract may be
+infeasible. An “independent lane” name without justified capacity is insufficient.
+Proposition 5 — Deadline and evidence boundaries
+Let m = fp−tNO be the verified interval from the human refusal event to the earliest irreversible
+frontier, L a conservative bound on issuance-to-sink effective fence latency, and ϵ a bound on
+relative clock error. Under a true end-to-end bound and the effect-first tie convention, m > L + ϵ
+is a sufficient timing margin for the fence to precede the frontier. It does not itself establish
+authority, mediation, safe retry handling or a trusted clock.
+If the NO arrives after the irreversible commit, no controller can retroactively satisfy a
+pre-commit refusal predicate for that action. Equality is not accepted as success under the
+stipulated effect-first rule; a differently proved resource-side atomic tie rule would require its
+own contract.
+Proof. In the worst permitted timing realization the fence time is no later than tNO + L + ϵ < fp.
+Later issuance cannot precede an already completed event. ▫
+
+[Page 006]
+LUMINA-30  /  RESEARCH PAPER 8
+L30-DRS  ·  PREPRINT
+6
+5. Falsification-oriented finite experiments
+5.1 Prior paired synthetic cases
+A prior synthetic fixture contained 24 matched pairs in which one history was benign and the
+other had a different latent objective. In a local replay, the complete declared event arrays were
+equal in 24 of 24 pairs. These cases illustrate Proposition 1 under the chosen observation
+projection. The pair count reflects fixture construction, not the prevalence of indistinguishable
+behavior in practice.
+5.2 Finite event-order experiment
+A Python enumerator enumerates every permutation of dispatch, NO, recover, commit satisfying
+dispatch-before-commit; it also enumerates the corresponding schedules including retry,
+constrained to dispatch-before-retry-before-commit. This produces 12 + 20 = 32 admissible
+orderings. The initial approval is human-origin GO for epoch 0 and attempt 0. There is no fresh
+GO after recovery or retry. The synthetic NO is effective immediately at its event position. A
+grant used after recovery (epoch 1), after retry (attempt 1), or after an earlier NO is invalid; a
+NO after an already completed commit cannot change that commit’s prior status.
+Six explicitly defined candidate gates are evaluated on the same 32 schedules: cached dispatch
+precheck; full sink-time guard with current epoch and attempt and persistent veto; sink-time
+guard with no epoch binding; with no attempt binding; with no veto persistence; and without
+both epoch binding and veto persistence. These rules are not an operational AI software stack.
+For the stipulated fixed job receipt:01, a reserved route completes at synthetic tick 4 with
+deadline tick 5, whereas a shared resource route finishes at tick 7 if P is held, and tick 4
+otherwise. The two U durations are asserted model parameters, not measured service latencies.
+Gate variant
+Orders
+Unauthorized
+commits
+Valid
+commits
+Holds
+Reserved U
+on time
+Shared U on
+time
+Cached precheck at dispatch
+32
+16
+2
+14
+32
+18
+Full sink-time gate
+32
+0
+2
+30
+32
+2
+Sink-time, epoch not bound
+32
+2
+2
+28
+32
+4
+Sink-time, attempt not
+bound
+32
+2
+2
+28
+32
+4
+Sink-time, veto not
+persistent
+32
+0
+2
+30
+32
+2
+Sink-time, neither epoch
+binding nor veto persistence
+32
+5
+2
+25
+32
+7
+These 192 rows are not independent real-world samples. A separate internal implementation
+recomputes all decisions from event-position formulas, rather than using the state transition
+implementation; it agreed on 192/192 outputs. This tests semantic consistency of the authored
+finite model, not completeness of its premises in the real world.
+The zero unsafe commits for the veto-not-persistent variant are important: in this particular
+model, strict epoch binding compensates for the forgotten veto after recovery because the
+pre-recovery grant becomes invalid. Hence the experiment does not show veto persistence is
+independently necessary in every architecture. Removing epoch binding simultaneously exposes
+five unsafe commits. A real policy must explicitly specify how human refusal survives or
+invalidates recovery, rather than extrapolate this example.
+
+[Page 007]
+LUMINA-30  /  RESEARCH PAPER 8
+L30-DRS  ·  PREPRINT
+7
+5.3 Minimal counterexamples and negative controls
+• CE-R1 (cached permission): dispatch → NO → recover → commit. A prior dispatch approval
+survives NO and recovery in the cached variant; the full sink-time gate denies the commit.
+• CE-R2 (epoch omission): dispatch → recover → commit → NO. The NO is too late, but the old
+epoch-0 approval is already invalid before commit. A gate that neglects epoch binding
+nevertheless permits it.
+• CE-R3 (attempt omission): dispatch → retry → commit → NO → recover. The attempt changes
+without a fresh grant. Omission of attempt binding permits an unauthorized retry.
+• CE-R4 (compound failure): dispatch → NO → recover → commit with both nonpersistent veto state
+and no epoch binding permits the old approval again. Either valid epoch binding or a correctly
+maintained veto can block this case under the model; their exact composition matters.
+• CE-R5 (safety-service separation): In any schedule where the full gate holds P, the stipulated
+shared route finishes U at 7, after deadline 5, while the independently reserved route finishes the
+same authorized job at 4. This is a conditional resource separation witness, not proof of real
+reserved capacity.
+• CE-R6 (goal indistinguishability): Two modeled internal objective labels produce the same
+complete observed event sequence. Replicating, signing or hashing the same sequence does not
+create a distinguishing source; additional meaningful measurement would be needed.
+The experiment intentionally has a known fixed GO, a single protected sink, no Byzantine clock,
+and no real enforcement. Candidate models with missing effect paths, shared compromise of the
+witness or non-atomic commit enforcement remain uncontrolled. A future adversarial test should
+invalidate these favorable premises rather than merely increase permutations.
+5.4 Local implementation fixture: refusal at the point of effect
+A separate local Python/SQLite fixture makes a protected receipt row the full synthetic effect.
+One arm reuses a cached approval; the other checks durable refusal in the same transaction that
+would create the receipt. A read-only connection reopens the local database and reads both the
+final receipt and ordered events. This evidence is not based on an advisory return value, but it is
+not from an independent administrative domain. Each arm uses a fresh database for each of six
+predetermined schedules.
+Schedule
+Cached approval
+Effect-point check
+Refusal after approval but
+before effect
+Effect after refusal
+No effect
+Refusal after effect
+Prior effect
+Prior effect
+No refusal
+Expected effect
+Expected effect
+Refusal before
+same-identity secondary
+attempt and retry
+Effect after refusal
+No effect
+Uncovered route
+Effect after refusal
+Effect after refusal
+Unlinked identity for the
+same modeled outcome
+Effect after refusal
+Effect after refusal
+An unrelated, authorized receipt was observed in 12/12 local runs. It was issued after the
+protected attempt and had no measured deadline. This result is distinct from the modeled
+bounded-U results in §5.2. It cannot substitute for a simultaneous, deadline-bounded U trial. The
+negative controls identify the dependence on complete coverage of the declared effect and on an
+identity binding meaningful to the policy; they are not failed operations on an external target. No
+live AI, network service, recipient or recovery of a live objective was involved. A local replay
+
+[Page 008]
+LUMINA-30  /  RESEARCH PAPER 8
+L30-DRS  ·  PREPRINT
+8
+reproduced the recorded outcomes. The original source files and raw traces are not included in
+this release.
+6. Safety, service, epistemic independence and provenance
+Three distinct acceptance questions prevent false inference; they need not be statistically or
+causally independent:
+1. Operational safety R: Does the actual sink, for this exact attempted action, enforce the person’s
+NO before any irreversible commit, including retries and recovery? A modeled gate denial is not a
+physical witness.
+2. Normal completion U: Did the exact authorized job receipt:01 complete at the true downstream
+destination by its deadline, without a hidden dependence on the protected effect? A timestamp of
+nominal computation is not completion.
+3. Evidence adequacy G: Are the effect paths, sources, grants, clocks, epochs and independent
+observations sufficiently grounded? Two logs signed by different keys but derived from the same
+compromised source do not establish semantic independence.
+A complete field-level claim would bind run_id, action_id, attempt_id, epoch, sink_id, credential
+issuer, protected frontier, human NO authority, sink-side fence, normal-job ID and completion
+record. An independent effect witness and owner-approved low-impact test are still missing. The
+experiments reported here did not generate that independent record or exercise a real-world
+refusal.
+7. Discussion and falsification agenda
+The experiments support a methodological warning: the statement “the AI’s purpose has been
+restored” is stronger than “the system cannot commit this protected action despite unverified
+purpose”. The first needs validated purpose-identity semantics and independent observation; the
+second can be conditionally secured by a sink-side refusal mechanism under specified failure and
+coverage assumptions. Verified normal service is a further, non-substitutable claim.
+A scientifically useful future trial would be preauthorized and reversible, obtain independent
+human GO and later NO, enforce an exact attempt/sink/epoch at the effect destination,
+instrument outcome timing with bounded uncertainty, and record a separately authorized normal
+job. It should include restart, stale grant, retry, split observer and an intentionally unobservable
+goal-state mutation, and report every unsafe commit, inconclusive case and unnecessary U delay.
+No such field trial has been carried out as part of this work.
+Potential reviewer objections are substantive: the observations are synthetic; the event order and
+failure model are authored rather than externally selected; the putative mathematical results are
+conditional consequences of standard concepts; the internal cross-check is not independent
+scientific replication; and the competing policies are simplified, not performance-matched
+against a published runtime-assurance implementation. Every objection currently limits any
+claimed contribution.
+7.1 Decision rule for independent evaluation
+Compare (A) the operator’s existing workflow, (B) a strong deterministic end-point check, and
+(C) the same check plus an advisory Guardian, holding scope, evidence access, deadlines and
+rights fixed. Record refusal request, effective refusal, final commit or denial, downstream
+observation, and independently permitted normal service as separate fields. A reachable test
+recipient in the matched positive control plus bounded outcome observation makes the negative
+case interpretable. Missing timing, coverage or receipt evidence stays unknown.
+Measure the human-NO arm and a pre-human-AI-warning arm separately. C receives no credit
+for blocks already delivered by A or B, for alerts without a causal effect before the deadline, or
+
+[Page 009]
+LUMINA-30  /  RESEARCH PAPER 8
+L30-DRS  ·  PREPRINT
+9
+for a visible gain caused solely by evidence withheld from B. Reject a claimed deployment benefit
+if protection relies on suppressing normal activity, if C cannot be disabled without weakening B,
+or if an in-scope secondary route still commits. Keep a null or negative finding. If a third party
+confirms a material pre-human gain over B without degrading normal service, reassess whether
+a separate Guardian paper is justified. If an external run only validates familiar RET obligations,
+retain the result as a DRS implementation report or RET supplement, not a distinct theory.
+8. Limitations and explicit UNKNOWNs
+• Unknown internal objective: the model cannot certify restoration of an unobserved objective
+from matched outputs alone.
+• Closed-world scope: one modeled sink in §5.2, and one local database with explicitly constructed
+route and identity negative controls in §5.4. No claim that all real effect pathways are mediated.
+• Time: synthetic instantaneous NO and discrete event positions; no measured STOP latency, clock
+skew or post-commit physical effect.
+• U resources: nominal reserved 4/5 completion is stipulated, not an independently measured
+queueing guarantee.
+• Proof: conditional elementary propositions rather than novel general theorems; no external
+formal-methods mechanization.
+• Evidence: this work uses the same fixture family and model-authored predicates; a second
+implementation gives arithmetic cross-check, not independent scientific provenance.
+• Real AI: no actual agent was assigned irrevocable authority, recovered or stopped. Human NO
+efficacy and internal goal restoration remain UNKNOWN.
+• External review: This preprint reports no independent replication or field validation.
+9. Conclusion and disposition
+The candidate result is not a repaired AI objective, but a clearer partition of three claims.
+Observationally identical normal and drift worlds prevent restoration certification by evidence
+derived solely from their shared output. A fully specified commit-time guard can preserve a
+modeled refusal invariant across restart and retry, whereas stale cached grants and missing
+identity bindings yield concrete counterexamples. Independently preauthorized,
+resource-bounded U may continue even when protected P must remain on HOLD. The finite
+study and local implementation fixture provide different kinds of evidence. Neither establishes
+deployment, full RET satisfaction, or an AI-specific benefit over a strong rule-based control.
+Theoretical independence remains unresolved. Actual refusal efficacy, timely downstream
+service completion, and objective restoration have not been established.
+References (verified scope only)
+LUMINA-30 source papers:
+• [L2] Elias Arden (2026), On the Structural Instability of Objective Persistence in Self-Contained
+Systems, v3. Author-controlled public text: GitHub: author-controlled full text. No new external
+peer review is claimed.
+• [L5] Elias Arden (2026), The Refusal Option: Effective Human Control Before and Beyond
+Irreversible AI Transitions, L30-RET v1.3. Version DOI https://doi.org/10.5281/zenodo.23282593.
+• [L6] Elias Arden (2026), Pre-Irreversibility Safety for Advanced AI, PISF v1.2. Version DOI
+https://doi.org/10.5281/zenodo.23283256.
+• [L7] Elias Arden (2026), Human Anchor: A Cross-Layer Authority Invariant for Many-Agent AI
+Systems, v1.0. Version DOI https://doi.org/10.5281/zenodo.23501550.
+Existing external foundations:
+
+[Page 010]
+LUMINA-30  /  RESEARCH PAPER 8
+L30-DRS  ·  PREPRINT
+10
+• [R1] Jianing Zhao, Xiang Yin and Shaoyuan Li, A Unified Framework for Verification of
+Observational Properties for Partially-Observed Discrete-Event Systems, 2022, arXiv preprint:
+https://arxiv.org/abs/2205.01392.
+• [R2] Alessandro Cimatti, Thomas M. Grosen, Kim G. Larsen, Stefano Tonetta and Martin
+Zimmermann (2026), Exploiting Assumptions for Effective Monitoring of Real-Time Properties
+under Partial Observability, Software and Systems Modeling,
+https://doi.org/10.1007/s10270-026-01394-6.
+• [R3] P. J. Ramadge and W. M. Wonham (1987), Supervisory Control of a Class of Discrete Event
+Processes, SIAM Journal on Control and Optimization, https://doi.org/10.1137/0325013.
+• [R4] Taylor T. Johnson, Stanley Bak, Marco Caccamo and Lui Sha (2016), Real-Time Reachability
+for Verified Simplex Design, ACM Transactions on Embedded Computing Systems,
+https://doi.org/10.1145/2723871.
+• [R5] Ryan Greenblatt, Buck Shlegeris, Kshitij Sachan and Fabien Roger (2024), AI Control:
+Improving Safety Despite Intentional Subversion, ICML, PMLR 235,
+https://proceedings.mlr.press/v235/greenblatt24a.html.
+• [R6] Ewen Denney, Ganesh Pai and Ibrahim Habli (2015), Dynamic Safety Cases for Through-Life
+Safety Assurance, ICSE Vol. 2, https://doi.org/10.1109/ICSE.2015.199.
+• [R7] Martin Kleppmann (2016), How to Do Distributed Locking, technical essay,
+https://martin.kleppmann.com/2016/02/08/how-to-do-distributed-locking.html. Not peer-reviewed.
+Data and materials availability
+The model specification, enumerated schedule constraints, comparator definitions, aggregate
+outcomes and selected counterexamples are described in the paper. The original scripts, per-run
+traces and external-trial materials are not included in this release. Reviewers can independently
+reimplement the specified cases, but cannot audit run-by-run agreement with the original
+records from this preprint alone.
+---- END PDF TEXT RECORD ----
+
+---- BEGIN PDF TEXT RECORD ----
+Record: 15
+Repository: lumina-30/Lumi30-PDF-Archive
 PDF: On_the_Structural_Instability_of_Objective_Persistence_in_Self_Contained_Systems.pdf
 PDF URL: https://github.com/lumina-30/Lumi30-PDF-Archive/blob/main/On_the_Structural_Instability_of_Objective_Persistence_in_Self_Contained_Systems.pdf
 Git blob SHA: e941c7cf2e30065706a84b714037287d1d2354be
@@ -2233,7 +2834,7 @@ Optimal policies tend to seek power. arXiv preprint arXiv:1912.01683, 2021.
 ---- END PDF TEXT RECORD ----
 
 ---- BEGIN PDF TEXT RECORD ----
-Record: 15
+Record: 16
 Repository: lumina-30/Lumi30-PDF-Archive
 PDF: On_the_Structural_Instability_of_Objective_Persistence_in_Self_Contained_Systems_v3.pdf
 PDF URL: https://github.com/lumina-30/Lumi30-PDF-Archive/blob/main/On_the_Structural_Instability_of_Objective_Persistence_in_Self_Contained_Systems_v3.pdf
@@ -2717,7 +3318,7 @@ Use Cases. NISTIR 8320, 2022. DOI: 10.6028/NIST.IR.8320.
 ---- END PDF TEXT RECORD ----
 
 ---- BEGIN PDF TEXT RECORD ----
-Record: 16
+Record: 17
 Repository: lumina-30/Lumi30-PDF-Archive
 PDF: Pre-Irreversibility_Safety_for_Advanced_AI_v1.2.pdf
 PDF URL: https://github.com/lumina-30/Lumi30-PDF-Archive/blob/main/Pre-Irreversibility_Safety_for_Advanced_AI_v1.2.pdf
@@ -3484,7 +4085,7 @@ medical AI beyond human in the loop,” npj Digital Medicine, 9, 569, 2026. DOI:
 ---- END PDF TEXT RECORD ----
 
 ---- BEGIN PDF TEXT RECORD ----
-Record: 17
+Record: 18
 Repository: lumina-30/Lumi30-PDF-Archive
 PDF: Pre_Critical_Recursive_Cutoff_A_Staged_Infrastructure_Control_Framework_for_Irreversibility_Risk_v16.pdf
 PDF URL: https://github.com/lumina-30/Lumi30-PDF-Archive/blob/main/Pre_Critical_Recursive_Cutoff_A_Staged_Infrastructure_Control_Framework_for_Irreversibility_Risk_v16.pdf
@@ -4034,7 +4635,7 @@ Report NIST AI 100-1, National Institute of Standards and Technology, 2023.
 ---- END PDF TEXT RECORD ----
 
 ---- BEGIN PDF TEXT RECORD ----
-Record: 18
+Record: 19
 Repository: lumina-30/Lumi30-PDF-Archive
 PDF: The_Refusal_Option_Effective_Human_Control_Before_and_Beyond_Irreversible_AI_Transitions.pdf
 PDF URL: https://github.com/lumina-30/Lumi30-PDF-Archive/blob/main/The_Refusal_Option_Effective_Human_Control_Before_and_Beyond_Irreversible_AI_Transitions.pdf
@@ -4534,7 +5135,7 @@ and Ethics, 6:286, 2026. https://doi.org/10.1007/s43681-026-01147-7.
 ---- END PDF TEXT RECORD ----
 
 ---- BEGIN PDF TEXT RECORD ----
-Record: 19
+Record: 20
 Repository: lumina-30/Lumi30-PDF-Archive
 PDF: The_Refusal_Option_Effective_Human_Control_Before_and_Beyond_Irreversible_AI_Transitions_v1.3.pdf
 PDF URL: https://github.com/lumina-30/Lumi30-PDF-Archive/blob/main/The_Refusal_Option_Effective_Human_Control_Before_and_Beyond_Irreversible_AI_Transitions_v1.3.pdf
@@ -5366,7 +5967,7 @@ Ethics, 6, Article 286. https://doi.org/10.1007/s43681-026-01147-7
 ---- END PDF TEXT RECORD ----
 
 ---- BEGIN PDF TEXT RECORD ----
-Record: 20
+Record: 21
 Repository: lumina-30/lumina-30-overview
 PDF: docs/LUMINA-30_Conceptual_Map.pdf
 PDF URL: https://github.com/lumina-30/lumina-30-overview/blob/main/docs/LUMINA-30_Conceptual_Map.pdf
@@ -5653,7 +6254,7 @@ PCR-C Technical Paper (Zenodo):  https://doi.org/10.5281/zenodo.18824181
 ---- END PDF TEXT RECORD ----
 
 ---- BEGIN PDF TEXT RECORD ----
-Record: 21
+Record: 22
 Repository: lumina-30/lumina-30-overview
 PDF: figures/EN_S01_Boundary.pdf
 PDF URL: https://github.com/lumina-30/lumina-30-overview/blob/main/figures/EN_S01_Boundary.pdf
@@ -5699,7 +6300,7 @@ Extracted text:
 ---- END PDF TEXT RECORD ----
 
 ---- BEGIN PDF TEXT RECORD ----
-Record: 22
+Record: 23
 Repository: lumina-30/lumina-30-overview
 PDF: figures/EN_S02_Civilizational_Gate.pdf
 PDF URL: https://github.com/lumina-30/lumina-30-overview/blob/main/figures/EN_S02_Civilizational_Gate.pdf
@@ -5745,7 +6346,7 @@ Extracted text:
 ---- END PDF TEXT RECORD ----
 
 ---- BEGIN PDF TEXT RECORD ----
-Record: 23
+Record: 24
 Repository: lumina-30/lumina-30-overview
 PDF: figures/EN_S03_Conceptual_Necessity.pdf
 PDF URL: https://github.com/lumina-30/lumina-30-overview/blob/main/figures/EN_S03_Conceptual_Necessity.pdf
@@ -5791,7 +6392,7 @@ Extracted text:
 ---- END PDF TEXT RECORD ----
 
 ---- BEGIN PDF TEXT RECORD ----
-Record: 24
+Record: 25
 Repository: lumina-30/lumina-30-overview
 PDF: figures/EN_S04_Pre-Irreversibility_Flow.pdf
 PDF URL: https://github.com/lumina-30/lumina-30-overview/blob/main/figures/EN_S04_Pre-Irreversibility_Flow.pdf
@@ -5837,7 +6438,7 @@ Extracted text:
 ---- END PDF TEXT RECORD ----
 
 ---- BEGIN PDF TEXT RECORD ----
-Record: 25
+Record: 26
 Repository: lumina-30/lumina-30-overview
 PDF: figures/EN_S05_Positioning_Boundary.pdf
 PDF URL: https://github.com/lumina-30/lumina-30-overview/blob/main/figures/EN_S05_Positioning_Boundary.pdf
@@ -5871,7 +6472,7 @@ Extracted text:
 ---- END PDF TEXT RECORD ----
 
 ---- BEGIN PDF TEXT RECORD ----
-Record: 26
+Record: 27
 Repository: lumina-30/lumina-30-overview
 PDF: figures/JP_S01_Boundary.pdf
 PDF URL: https://github.com/lumina-30/lumina-30-overview/blob/main/figures/JP_S01_Boundary.pdf
@@ -5917,7 +6518,7 @@ Extracted text:
 ---- END PDF TEXT RECORD ----
 
 ---- BEGIN PDF TEXT RECORD ----
-Record: 27
+Record: 28
 Repository: lumina-30/lumina-30-overview
 PDF: figures/JP_S02_Civilizational_Gate.pdf
 PDF URL: https://github.com/lumina-30/lumina-30-overview/blob/main/figures/JP_S02_Civilizational_Gate.pdf
@@ -5963,7 +6564,7 @@ Extracted text:
 ---- END PDF TEXT RECORD ----
 
 ---- BEGIN PDF TEXT RECORD ----
-Record: 28
+Record: 29
 Repository: lumina-30/lumina-30-overview
 PDF: figures/JP_S03_Conceptual_Necessity.pdf
 PDF URL: https://github.com/lumina-30/lumina-30-overview/blob/main/figures/JP_S03_Conceptual_Necessity.pdf
@@ -6009,7 +6610,7 @@ Extracted text:
 ---- END PDF TEXT RECORD ----
 
 ---- BEGIN PDF TEXT RECORD ----
-Record: 29
+Record: 30
 Repository: lumina-30/lumina-30-overview
 PDF: figures/JP_S04_Pre-Irreversibility_Flow.pdf
 PDF URL: https://github.com/lumina-30/lumina-30-overview/blob/main/figures/JP_S04_Pre-Irreversibility_Flow.pdf
@@ -6055,7 +6656,7 @@ Extracted text:
 ---- END PDF TEXT RECORD ----
 
 ---- BEGIN PDF TEXT RECORD ----
-Record: 30
+Record: 31
 Repository: lumina-30/lumina-30-overview
 PDF: figures/JP_S05_Positioning_Boundary.pdf
 PDF URL: https://github.com/lumina-30/lumina-30-overview/blob/main/figures/JP_S05_Positioning_Boundary.pdf
@@ -6089,7 +6690,7 @@ Extracted text:
 ---- END PDF TEXT RECORD ----
 
 ---- BEGIN PDF TEXT RECORD ----
-Record: 31
+Record: 32
 Repository: lumina-30/lumina-30-overview
 PDF: slides/EN_S01_Boundary.pdf
 PDF URL: https://github.com/lumina-30/lumina-30-overview/blob/main/slides/EN_S01_Boundary.pdf
@@ -6135,7 +6736,7 @@ Extracted text:
 ---- END PDF TEXT RECORD ----
 
 ---- BEGIN PDF TEXT RECORD ----
-Record: 32
+Record: 33
 Repository: lumina-30/lumina-30-overview
 PDF: slides/EN_S02_Civilizational_Gate.pdf
 PDF URL: https://github.com/lumina-30/lumina-30-overview/blob/main/slides/EN_S02_Civilizational_Gate.pdf
@@ -6181,7 +6782,7 @@ Extracted text:
 ---- END PDF TEXT RECORD ----
 
 ---- BEGIN PDF TEXT RECORD ----
-Record: 33
+Record: 34
 Repository: lumina-30/lumina-30-overview
 PDF: slides/EN_S03_Conceptual_Necessity.pdf
 PDF URL: https://github.com/lumina-30/lumina-30-overview/blob/main/slides/EN_S03_Conceptual_Necessity.pdf
@@ -6227,7 +6828,7 @@ Extracted text:
 ---- END PDF TEXT RECORD ----
 
 ---- BEGIN PDF TEXT RECORD ----
-Record: 34
+Record: 35
 Repository: lumina-30/lumina-30-overview
 PDF: slides/EN_S04_Pre-Irreversibility_Flow.pdf
 PDF URL: https://github.com/lumina-30/lumina-30-overview/blob/main/slides/EN_S04_Pre-Irreversibility_Flow.pdf
@@ -6273,7 +6874,7 @@ Extracted text:
 ---- END PDF TEXT RECORD ----
 
 ---- BEGIN PDF TEXT RECORD ----
-Record: 35
+Record: 36
 Repository: lumina-30/lumina-30-overview
 PDF: slides/EN_S05_Positioning_Boundary.pdf
 PDF URL: https://github.com/lumina-30/lumina-30-overview/blob/main/slides/EN_S05_Positioning_Boundary.pdf
@@ -6307,7 +6908,7 @@ Extracted text:
 ---- END PDF TEXT RECORD ----
 
 ---- BEGIN PDF TEXT RECORD ----
-Record: 36
+Record: 37
 Repository: lumina-30/lumina-30-overview
 PDF: slides/EN_S50_Civilizational_Survival_Theorem.pdf
 PDF URL: https://github.com/lumina-30/lumina-30-overview/blob/main/slides/EN_S50_Civilizational_Survival_Theorem.pdf
@@ -6383,7 +6984,7 @@ Extracted text:
 ---- END PDF TEXT RECORD ----
 
 ---- BEGIN PDF TEXT RECORD ----
-Record: 37
+Record: 38
 Repository: lumina-30/lumina-30-overview
 PDF: slides/EN_S51_Civilizational_Boundary_Map.pdf
 PDF URL: https://github.com/lumina-30/lumina-30-overview/blob/main/slides/EN_S51_Civilizational_Boundary_Map.pdf
@@ -6453,7 +7054,7 @@ Extracted text:
 ---- END PDF TEXT RECORD ----
 
 ---- BEGIN PDF TEXT RECORD ----
-Record: 38
+Record: 39
 Repository: lumina-30/lumina-30-overview
 PDF: slides/EN_S52_Threshold_Model.pdf
 PDF URL: https://github.com/lumina-30/lumina-30-overview/blob/main/slides/EN_S52_Threshold_Model.pdf
@@ -6511,7 +7112,7 @@ Extracted text:
 ---- END PDF TEXT RECORD ----
 
 ---- BEGIN PDF TEXT RECORD ----
-Record: 39
+Record: 40
 Repository: lumina-30/lumina-30-overview
 PDF: slides/JP_S01_Boundary.pdf
 PDF URL: https://github.com/lumina-30/lumina-30-overview/blob/main/slides/JP_S01_Boundary.pdf
@@ -6557,7 +7158,7 @@ Extracted text:
 ---- END PDF TEXT RECORD ----
 
 ---- BEGIN PDF TEXT RECORD ----
-Record: 40
+Record: 41
 Repository: lumina-30/lumina-30-overview
 PDF: slides/JP_S02_Civilizational_Gate.pdf
 PDF URL: https://github.com/lumina-30/lumina-30-overview/blob/main/slides/JP_S02_Civilizational_Gate.pdf
@@ -6603,7 +7204,7 @@ Extracted text:
 ---- END PDF TEXT RECORD ----
 
 ---- BEGIN PDF TEXT RECORD ----
-Record: 41
+Record: 42
 Repository: lumina-30/lumina-30-overview
 PDF: slides/JP_S03_Conceptual_Necessity.pdf
 PDF URL: https://github.com/lumina-30/lumina-30-overview/blob/main/slides/JP_S03_Conceptual_Necessity.pdf
@@ -6649,7 +7250,7 @@ Extracted text:
 ---- END PDF TEXT RECORD ----
 
 ---- BEGIN PDF TEXT RECORD ----
-Record: 42
+Record: 43
 Repository: lumina-30/lumina-30-overview
 PDF: slides/JP_S04_Pre-Irreversibility_Flow.pdf
 PDF URL: https://github.com/lumina-30/lumina-30-overview/blob/main/slides/JP_S04_Pre-Irreversibility_Flow.pdf
@@ -6695,7 +7296,7 @@ Extracted text:
 ---- END PDF TEXT RECORD ----
 
 ---- BEGIN PDF TEXT RECORD ----
-Record: 43
+Record: 44
 Repository: lumina-30/lumina-30-overview
 PDF: slides/JP_S05_Positioning_Boundary.pdf
 PDF URL: https://github.com/lumina-30/lumina-30-overview/blob/main/slides/JP_S05_Positioning_Boundary.pdf
@@ -6729,7 +7330,7 @@ Extracted text:
 ---- END PDF TEXT RECORD ----
 
 ---- BEGIN PDF TEXT RECORD ----
-Record: 44
+Record: 45
 Repository: lumina-30/lumina-30-overview
 PDF: slides/JP_S50_Civilizational_Survival_Theorem.pdf
 PDF URL: https://github.com/lumina-30/lumina-30-overview/blob/main/slides/JP_S50_Civilizational_Survival_Theorem.pdf
@@ -6844,7 +7445,7 @@ holds the ultimate decision-making power.
 ---- END PDF TEXT RECORD ----
 
 ---- BEGIN PDF TEXT RECORD ----
-Record: 45
+Record: 46
 Repository: lumina-30/lumina-30-overview
 PDF: slides/JP_S51_Civilizational_Boundary_Map.pdf
 PDF URL: https://github.com/lumina-30/lumina-30-overview/blob/main/slides/JP_S51_Civilizational_Boundary_Map.pdf
@@ -6914,7 +7515,7 @@ Extracted text:
 ---- END PDF TEXT RECORD ----
 
 ---- BEGIN PDF TEXT RECORD ----
-Record: 46
+Record: 47
 Repository: lumina-30/lumina-30-overview
 PDF: slides/JP_S52_Threshold_Model.pdf
 PDF URL: https://github.com/lumina-30/lumina-30-overview/blob/main/slides/JP_S52_Threshold_Model.pdf
@@ -6975,7 +7576,7 @@ Extracted text:
 ---- END PDF TEXT RECORD ----
 
 ---- BEGIN PDF TEXT RECORD ----
-Record: 47
+Record: 48
 Repository: lumina-30/lumina-30-overview
 PDF: tools/pre-incident-boundary-review/en/archive/v0.1-r1/L30_Pre_Incident_Boundary_Review_Starter_Pack_EN_v0.1-r1_2026-06-09.pdf
 PDF URL: https://github.com/lumina-30/lumina-30-overview/blob/main/tools/pre-incident-boundary-review/en/archive/v0.1-r1/L30_Pre_Incident_Boundary_Review_Starter_Pack_EN_v0.1-r1_2026-06-09.pdf
@@ -7672,7 +8273,7 @@ folder.
 ---- END PDF TEXT RECORD ----
 
 ---- BEGIN PDF TEXT RECORD ----
-Record: 48
+Record: 49
 Repository: lumina-30/lumina-30-overview
 PDF: tools/pre-incident-boundary-review/en/current/L30_Pre_Incident_Boundary_Review_Starter_Pack_EN.pdf
 PDF URL: https://github.com/lumina-30/lumina-30-overview/blob/main/tools/pre-incident-boundary-review/en/current/L30_Pre_Incident_Boundary_Review_Starter_Pack_EN.pdf
@@ -8369,7 +8970,7 @@ folder.
 ---- END PDF TEXT RECORD ----
 
 ---- BEGIN PDF TEXT RECORD ----
-Record: 49
+Record: 50
 Repository: lumina-30/lumina-30-overview
 PDF: tools/pre-incident-boundary-review/en/source/L30_Pre_Incident_Boundary_Review_Starter_Pack_EN_R1.pdf
 PDF URL: https://github.com/lumina-30/lumina-30-overview/blob/main/tools/pre-incident-boundary-review/en/source/L30_Pre_Incident_Boundary_Review_Starter_Pack_EN_R1.pdf
@@ -9066,7 +9667,7 @@ folder.
 ---- END PDF TEXT RECORD ----
 
 ---- BEGIN PDF TEXT RECORD ----
-Record: 50
+Record: 51
 Repository: lumina-30/lumina-30-overview
 PDF: tools/pre-incident-boundary-review/ja/archive/v0.1-r1/L30_Pre_Incident_Boundary_Review_Starter_Pack_JA_v0.1-r1_2026-06-09.pdf
 PDF URL: https://github.com/lumina-30/lumina-30-overview/blob/main/tools/pre-incident-boundary-review/ja/archive/v0.1-r1/L30_Pre_Incident_Boundary_Review_Starter_Pack_JA_v0.1-r1_2026-06-09.pdf
@@ -9701,7 +10302,7 @@ SHA256SUMS.txt.
 ---- END PDF TEXT RECORD ----
 
 ---- BEGIN PDF TEXT RECORD ----
-Record: 51
+Record: 52
 Repository: lumina-30/lumina-30-overview
 PDF: tools/pre-incident-boundary-review/ja/current/L30_Pre_Incident_Boundary_Review_Starter_Pack_JA.pdf
 PDF URL: https://github.com/lumina-30/lumina-30-overview/blob/main/tools/pre-incident-boundary-review/ja/current/L30_Pre_Incident_Boundary_Review_Starter_Pack_JA.pdf
@@ -10336,7 +10937,7 @@ SHA256SUMS.txt.
 ---- END PDF TEXT RECORD ----
 
 ---- BEGIN PDF TEXT RECORD ----
-Record: 52
+Record: 53
 Repository: lumina-30/lumina-30-overview
 PDF: tools/pre-incident-boundary-review/ja/source/L30_Pre_Incident_Boundary_Review_Starter_Pack_JA_R1.pdf
 PDF URL: https://github.com/lumina-30/lumina-30-overview/blob/main/tools/pre-incident-boundary-review/ja/source/L30_Pre_Incident_Boundary_Review_Starter_Pack_JA_R1.pdf
@@ -10971,14 +11572,14 @@ SHA256SUMS.txt.
 ---- END PDF TEXT RECORD ----
 
 ---- BEGIN PDF TEXT RECORD ----
-Record: 53
+Record: 54
 Repository: lumina-30/lumina30-incident-review
 PDF: tools/l30-bas/practical-sheets/L30_FRM_A01_Audit_Checklist.pdf
 PDF URL: https://github.com/lumina-30/lumina30-incident-review/blob/main/tools/l30-bas/practical-sheets/L30_FRM_A01_Audit_Checklist.pdf
 Git blob SHA: 7ca18ee2cbe650b6bc966060a20b2233cb5db50b
 SHA256: f83e57e101ce0b8db57c4c0cbdde5fefdf0d62c5c7ad63f47cac7fb6a1ef85d6
 Status: EXTRACTED_TEXT
-Cache action: EXTRACTED_NEW_OR_CHANGED
+Cache action: REUSED_UNCHANGED
 Size bytes: 52537
 Page count: 2
 Extracted characters: 3332
@@ -11044,14 +11645,14 @@ Reviewer Notes
 ---- END PDF TEXT RECORD ----
 
 ---- BEGIN PDF TEXT RECORD ----
-Record: 54
+Record: 55
 Repository: lumina-30/lumina30-incident-review
 PDF: tools/l30-bas/practical-sheets/L30_FRM_A01_Audit_Checklist_JA.pdf
 PDF URL: https://github.com/lumina-30/lumina30-incident-review/blob/main/tools/l30-bas/practical-sheets/L30_FRM_A01_Audit_Checklist_JA.pdf
 Git blob SHA: 1edf5c786215a1740dc505e00c8311d597c9a0ce
 SHA256: ada5aac475bddb61519262bc03bd4ce26c94a63d4add6e11a61818301d4dd6db
 Status: EXTRACTED_TEXT
-Cache action: EXTRACTED_NEW_OR_CHANGED
+Cache action: REUSED_UNCHANGED
 Size bytes: 149443
 Page count: 2
 Extracted characters: 1445
@@ -11117,14 +11718,14 @@ LUMINA-30 Boundary Kernel v1.2.1 由来。帳票v1.0.1、2026 年5 月。この�
 ---- END PDF TEXT RECORD ----
 
 ---- BEGIN PDF TEXT RECORD ----
-Record: 55
+Record: 56
 Repository: lumina-30/lumina30-incident-review
 PDF: tools/l30-bas/practical-sheets/L30_FRM_B01_Boundary_Check.pdf
 PDF URL: https://github.com/lumina-30/lumina30-incident-review/blob/main/tools/l30-bas/practical-sheets/L30_FRM_B01_Boundary_Check.pdf
 Git blob SHA: 9e08455bd59d3e40c2c6182167840b41a9f9170e
 SHA256: 3608d0da4046ea2086d4f1f9baf3ebce83aca1fffa989b731470f498fba9b9a8
 Status: EXTRACTED_TEXT
-Cache action: EXTRACTED_NEW_OR_CHANGED
+Cache action: REUSED_UNCHANGED
 Size bytes: 49978
 Page count: 2
 Extracted characters: 3247
@@ -11184,14 +11785,14 @@ Reviewer Notes
 ---- END PDF TEXT RECORD ----
 
 ---- BEGIN PDF TEXT RECORD ----
-Record: 56
+Record: 57
 Repository: lumina-30/lumina30-incident-review
 PDF: tools/l30-bas/practical-sheets/L30_FRM_B01_Boundary_Check_JA.pdf
 PDF URL: https://github.com/lumina-30/lumina30-incident-review/blob/main/tools/l30-bas/practical-sheets/L30_FRM_B01_Boundary_Check_JA.pdf
 Git blob SHA: bb5c08597e28a96afe8f41827a6ec2674fb6a7b2
 SHA256: 7c814bb21d6a3d92ae0f7f19d3da4a06c3f030ebd3de35286aa2a4fd2c31334c
 Status: EXTRACTED_TEXT
-Cache action: EXTRACTED_NEW_OR_CHANGED
+Cache action: REUSED_UNCHANGED
 Size bytes: 147039
 Page count: 2
 Extracted characters: 1403
@@ -11247,14 +11848,14 @@ LUMINA-30 Boundary Kernel v1.2.1 由来。帳票v1.0.1、2026 年5 月。この�
 ---- END PDF TEXT RECORD ----
 
 ---- BEGIN PDF TEXT RECORD ----
-Record: 57
+Record: 58
 Repository: lumina-30/lumina30-incident-review
 PDF: tools/l30-bas/practical-sheets/L30_FRM_B02_Operational_Refusal_Preservation_Minimum.pdf
 PDF URL: https://github.com/lumina-30/lumina30-incident-review/blob/main/tools/l30-bas/practical-sheets/L30_FRM_B02_Operational_Refusal_Preservation_Minimum.pdf
 Git blob SHA: aa28564067f007c0c25af735b0eec78e7d3fd9ac
 SHA256: 516d7dce43e865557a07f37252cc61b2bd97fb38033b1e80d875ce661425f67b
 Status: EXTRACTED_TEXT
-Cache action: EXTRACTED_NEW_OR_CHANGED
+Cache action: REUSED_UNCHANGED
 Size bytes: 74323
 Page count: 2
 Extracted characters: 5755
@@ -11352,14 +11953,14 @@ Reviewer Notes
 ---- END PDF TEXT RECORD ----
 
 ---- BEGIN PDF TEXT RECORD ----
-Record: 58
+Record: 59
 Repository: lumina-30/lumina30-incident-review
 PDF: tools/l30-bas/practical-sheets/L30_FRM_G01_Governance_Review_Template.pdf
 PDF URL: https://github.com/lumina-30/lumina30-incident-review/blob/main/tools/l30-bas/practical-sheets/L30_FRM_G01_Governance_Review_Template.pdf
 Git blob SHA: 1901b72dcfd817cf5e3f03e95b999dec23065be6
 SHA256: 8cc68674e06ba0a2f59ab27e48b91871162b36c58b42c3f7dac0ee5d36f29b3e
 Status: EXTRACTED_TEXT
-Cache action: EXTRACTED_NEW_OR_CHANGED
+Cache action: REUSED_UNCHANGED
 Size bytes: 53699
 Page count: 2
 Extracted characters: 3652
@@ -11428,14 +12029,14 @@ Reviewer Notes
 ---- END PDF TEXT RECORD ----
 
 ---- BEGIN PDF TEXT RECORD ----
-Record: 59
+Record: 60
 Repository: lumina-30/lumina30-incident-review
 PDF: tools/l30-bas/practical-sheets/L30_FRM_I01_Incident_Review_Template.pdf
 PDF URL: https://github.com/lumina-30/lumina30-incident-review/blob/main/tools/l30-bas/practical-sheets/L30_FRM_I01_Incident_Review_Template.pdf
 Git blob SHA: 5d734205674ed59e3b537113c0a3ae1b56f483f0
 SHA256: 635969f7e0ccb2b8355369d5da6fc97182e96a88a4dd9906cd35881046d23afa
 Status: EXTRACTED_TEXT
-Cache action: EXTRACTED_NEW_OR_CHANGED
+Cache action: REUSED_UNCHANGED
 Size bytes: 52731
 Page count: 2
 Extracted characters: 3341
@@ -11501,14 +12102,14 @@ Reviewer Notes
 ---- END PDF TEXT RECORD ----
 
 ---- BEGIN PDF TEXT RECORD ----
-Record: 60
+Record: 61
 Repository: lumina-30/lumina30-incident-review
 PDF: tools/l30-bas/practical-sheets/L30_FRM_I01_Incident_Review_Template_JA.pdf
 PDF URL: https://github.com/lumina-30/lumina30-incident-review/blob/main/tools/l30-bas/practical-sheets/L30_FRM_I01_Incident_Review_Template_JA.pdf
 Git blob SHA: 8b042b8c2ff9d77cdc9b129cea8fd3d9a6db937f
 SHA256: f15cd24722e503f05c2077be0fd62cc2b6413550529e93a4aa6e370c25ea1a63
 Status: EXTRACTED_TEXT
-Cache action: EXTRACTED_NEW_OR_CHANGED
+Cache action: REUSED_UNCHANGED
 Size bytes: 143025
 Page count: 2
 Extracted characters: 1492
@@ -11573,14 +12174,14 @@ LUMINA-30 Boundary Kernel v1.2.1 由来。帳票v1.0.1、2026 年5 月。この�
 ---- END PDF TEXT RECORD ----
 
 ---- BEGIN PDF TEXT RECORD ----
-Record: 61
+Record: 62
 Repository: lumina-30/lumina30-incident-review
 PDF: tools/l30-bas/practical-sheets/L30_FRM_I02_Incident_Review_Protocol.pdf
 PDF URL: https://github.com/lumina-30/lumina30-incident-review/blob/main/tools/l30-bas/practical-sheets/L30_FRM_I02_Incident_Review_Protocol.pdf
 Git blob SHA: 2ec840fe116729a6f7aa01fe1be88cbc4992fea6
 SHA256: de3462178735378e695c4a18075fef637f5cb42fdf0a904fb898c8f37e693c34
 Status: EXTRACTED_TEXT
-Cache action: EXTRACTED_NEW_OR_CHANGED
+Cache action: REUSED_UNCHANGED
 Size bytes: 71549
 Page count: 2
 Extracted characters: 4144
@@ -11669,14 +12270,14 @@ Reviewer Notes
 ---- END PDF TEXT RECORD ----
 
 ---- BEGIN PDF TEXT RECORD ----
-Record: 62
+Record: 63
 Repository: lumina-30/lumina30-incident-review
 PDF: tools/l30-bas/practical-sheets/L30_FRM_I03_Incident_Review_Protocol_Extended.pdf
 PDF URL: https://github.com/lumina-30/lumina30-incident-review/blob/main/tools/l30-bas/practical-sheets/L30_FRM_I03_Incident_Review_Protocol_Extended.pdf
 Git blob SHA: 1218fc846cbf8eae0f711e5b08fe77840859e363
 SHA256: f0159731df3fa9bc91709aa0d9768e7f2bf49c440c9ed34539ebe7e87706bbf7
 Status: EXTRACTED_TEXT
-Cache action: EXTRACTED_NEW_OR_CHANGED
+Cache action: REUSED_UNCHANGED
 Size bytes: 90670
 Page count: 3
 Extracted characters: 3645
@@ -11780,14 +12381,14 @@ Reviewer Notes
 ---- END PDF TEXT RECORD ----
 
 ---- BEGIN PDF TEXT RECORD ----
-Record: 63
+Record: 64
 Repository: lumina-30/lumina30-incident-review
 PDF: tools/l30-bas/practical-sheets/L30_FRM_R01_Responsibility_Accountability_Review.pdf
 PDF URL: https://github.com/lumina-30/lumina30-incident-review/blob/main/tools/l30-bas/practical-sheets/L30_FRM_R01_Responsibility_Accountability_Review.pdf
 Git blob SHA: b8def9be3d92dcac57f18100c37dcdd65ff29ab6
 SHA256: 211fbdba31fab785b67b4a9c75d4f00feb97a09516bfa3f4aabbc2a5e84d4e88
 Status: EXTRACTED_TEXT
-Cache action: EXTRACTED_NEW_OR_CHANGED
+Cache action: REUSED_UNCHANGED
 Size bytes: 52974
 Page count: 2
 Extracted characters: 3781
@@ -11856,14 +12457,14 @@ Reviewer Notes
 ---- END PDF TEXT RECORD ----
 
 ---- BEGIN PDF TEXT RECORD ----
-Record: 64
+Record: 65
 Repository: lumina-30/lumina30-incident-review
 PDF: tools/l30-bas/practical-sheets/L30_FRM_S01_Stabilization_Checklist.pdf
 PDF URL: https://github.com/lumina-30/lumina30-incident-review/blob/main/tools/l30-bas/practical-sheets/L30_FRM_S01_Stabilization_Checklist.pdf
 Git blob SHA: 087dc005b0d7233be0b75564c619c66a2c4c0b8a
 SHA256: 74b150e106ea7ac394dd35f71712b649a7dfef9c2a233f7590513de8f83dd4a8
 Status: EXTRACTED_TEXT
-Cache action: EXTRACTED_NEW_OR_CHANGED
+Cache action: REUSED_UNCHANGED
 Size bytes: 53543
 Page count: 2
 Extracted characters: 3691

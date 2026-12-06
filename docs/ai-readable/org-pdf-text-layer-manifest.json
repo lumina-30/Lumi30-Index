@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T01:15:07Z",
+  "generated_at": "2026-12-06T00:27:49Z",
   "notice": "This file is generated automatically. Do not edit by hand.",
   "organization": "lumina-30",
   "scope": "public repositories visible to this workflow",
@@ -17,13 +17,13 @@
     "reuse_extracted_text_for_renames_when_git_blob_sha_matches": true,
     "extract_only_new_or_changed_pdfs": true
   },
-  "records_count": 64,
+  "records_count": 65,
   "repository_errors_count": 0,
   "stats": {
-    "pdfs_seen": 64,
-    "reused_unchanged": 52,
+    "pdfs_seen": 65,
+    "reused_unchanged": 64,
     "reused_renamed_same_blob": 0,
-    "downloaded_or_extracted": 12,
+    "downloaded_or_extracted": 1,
     "skipped_too_large": 0,
     "download_errors": 0
   },
@@ -261,6 +261,24 @@
       "status": "EXTRACTED_TEXT",
       "error": null,
       "cache_action": "REUSED_UNCHANGED"
+    },
+    {
+      "repository": "Lumi30-PDF-Archive",
+      "full_name": "lumina-30/Lumi30-PDF-Archive",
+      "repository_url": "https://github.com/lumina-30/Lumi30-PDF-Archive",
+      "default_branch": "main",
+      "archived": false,
+      "pdf_path": "LUMINA30_Paper8_L30-DRS_v0.4-public.1.pdf",
+      "pdf_url": "https://github.com/lumina-30/Lumi30-PDF-Archive/blob/main/LUMINA30_Paper8_L30-DRS_v0.4-public.1.pdf",
+      "raw_url": "https://raw.githubusercontent.com/lumina-30/Lumi30-PDF-Archive/main/LUMINA30_Paper8_L30-DRS_v0.4-public.1.pdf",
+      "git_blob_sha": "8911ecfd110b24d84caa1426a9fe318f2ccdcd33",
+      "sha256": "43efea9192d5ca4707a4f060fc66266d6c798dcad412ca16689c7fccb82263c5",
+      "size_bytes": 190961,
+      "page_count": 10,
+      "char_count": 33942,
+      "status": "EXTRACTED_TEXT",
+      "error": null,
+      "cache_action": "EXTRACTED_NEW_OR_CHANGED"
     },
     {
       "repository": "Lumi30-PDF-Archive",
@@ -980,7 +998,7 @@
       "char_count": 3332,
       "status": "EXTRACTED_TEXT",
       "error": null,
-      "cache_action": "EXTRACTED_NEW_OR_CHANGED"
+      "cache_action": "REUSED_UNCHANGED"
     },
     {
       "repository": "lumina30-incident-review",
@@ -998,7 +1016,7 @@
       "char_count": 1445,
       "status": "EXTRACTED_TEXT",
       "error": null,
-      "cache_action": "EXTRACTED_NEW_OR_CHANGED"
+      "cache_action": "REUSED_UNCHANGED"
     },
     {
       "repository": "lumina30-incident-review",
@@ -1016,7 +1034,7 @@
       "char_count": 3247,
       "status": "EXTRACTED_TEXT",
       "error": null,
-      "cache_action": "EXTRACTED_NEW_OR_CHANGED"
+      "cache_action": "REUSED_UNCHANGED"
     },
     {
       "repository": "lumina30-incident-review",
@@ -1034,7 +1052,7 @@
       "char_count": 1403,
       "status": "EXTRACTED_TEXT",
       "error": null,
-      "cache_action": "EXTRACTED_NEW_OR_CHANGED"
+      "cache_action": "REUSED_UNCHANGED"
     },
     {
       "repository": "lumina30-incident-review",
@@ -1052,7 +1070,7 @@
       "char_count": 5755,
       "status": "EXTRACTED_TEXT",
       "error": null,
-      "cache_action": "EXTRACTED_NEW_OR_CHANGED"
+      "cache_action": "REUSED_UNCHANGED"
     },
     {
       "repository": "lumina30-incident-review",
@@ -1070,7 +1088,7 @@
       "char_count": 3652,
       "status": "EXTRACTED_TEXT",
       "error": null,
-      "cache_action": "EXTRACTED_NEW_OR_CHANGED"
+      "cache_action": "REUSED_UNCHANGED"
     },
     {
       "repository": "lumina30-incident-review",
@@ -1088,7 +1106,7 @@
       "char_count": 3341,
       "status": "EXTRACTED_TEXT",
       "error": null,
-      "cache_action": "EXTRACTED_NEW_OR_CHANGED"
+      "cache_action": "REUSED_UNCHANGED"
     },
     {
       "repository": "lumina30-incident-review",
@@ -1106,7 +1124,7 @@
       "char_count": 1492,
       "status": "EXTRACTED_TEXT",
       "error": null,
-      "cache_action": "EXTRACTED_NEW_OR_CHANGED"
+      "cache_action": "REUSED_UNCHANGED"
     },
     {
       "repository": "lumina30-incident-review",
@@ -1124,7 +1142,7 @@
       "char_count": 4144,
       "status": "EXTRACTED_TEXT",
       "error": null,
-      "cache_action": "EXTRACTED_NEW_OR_CHANGED"
+      "cache_action": "REUSED_UNCHANGED"
     },
     {
       "repository": "lumina30-incident-review",
@@ -1142,7 +1160,7 @@
       "char_count": 3645,
       "status": "EXTRACTED_TEXT",
       "error": null,
-      "cache_action": "EXTRACTED_NEW_OR_CHANGED"
+      "cache_action": "REUSED_UNCHANGED"
     },
     {
       "repository": "lumina30-incident-review",
@@ -1160,7 +1178,7 @@
       "char_count": 3781,
       "status": "EXTRACTED_TEXT",
       "error": null,
-      "cache_action": "EXTRACTED_NEW_OR_CHANGED"
+      "cache_action": "REUSED_UNCHANGED"
     },
     {
       "repository": "lumina30-incident-review",
@@ -1178,7 +1196,7 @@
       "char_count": 3691,
       "status": "EXTRACTED_TEXT",
       "error": null,
-      "cache_action": "EXTRACTED_NEW_OR_CHANGED"
+      "cache_action": "REUSED_UNCHANGED"
     }
   ],
   "repository_errors": []
