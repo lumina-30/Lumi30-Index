@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T00:27:49Z",
+  "generated_at": "2026-12-07T00:32:04Z",
   "notice": "This file is generated automatically. Do not edit by hand.",
   "organization": "lumina-30",
   "scope": "public repositories visible to this workflow",
@@ -21,9 +21,9 @@
   "repository_errors_count": 0,
   "stats": {
     "pdfs_seen": 65,
-    "reused_unchanged": 64,
+    "reused_unchanged": 65,
     "reused_renamed_same_blob": 0,
-    "downloaded_or_extracted": 1,
+    "downloaded_or_extracted": 0,
     "skipped_too_large": 0,
     "download_errors": 0
   },
@@ -278,7 +278,7 @@
       "char_count": 33942,
       "status": "EXTRACTED_TEXT",
       "error": null,
-      "cache_action": "EXTRACTED_NEW_OR_CHANGED"
+      "cache_action": "REUSED_UNCHANGED"
     },
     {
       "repository": "Lumi30-PDF-Archive",

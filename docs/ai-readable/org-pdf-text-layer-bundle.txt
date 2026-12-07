@@ -1,6 +1,6 @@
 LUMINA-30 Organization PDF Text Layer Bundle
 This file is generated automatically. Do not edit by hand.
-Generated: 2026-12-06T00:27:49Z
+Generated: 2026-12-07T00:32:04Z
 Organization: lumina-30
 
 Authority:
@@ -20,9 +20,9 @@ Unchanged PDFs reuse cached extracted text when possible; only new or changed PD
 
 Run statistics:
 PDFs seen: 65
-Reused unchanged: 64
+Reused unchanged: 65
 Reused renamed same blob: 0
-Downloaded/extracted: 1
+Downloaded/extracted: 0
 Skipped too large: 0
 Download errors: 0
 
@@ -1937,7 +1937,7 @@ PDF URL: https://github.com/lumina-30/Lumi30-PDF-Archive/blob/main/LUMINA30_Pape
 Git blob SHA: 8911ecfd110b24d84caa1426a9fe318f2ccdcd33
 SHA256: 43efea9192d5ca4707a4f060fc66266d6c798dcad412ca16689c7fccb82263c5
 Status: EXTRACTED_TEXT
-Cache action: EXTRACTED_NEW_OR_CHANGED
+Cache action: REUSED_UNCHANGED
 Size bytes: 190961
 Page count: 10
 Extracted characters: 33942
