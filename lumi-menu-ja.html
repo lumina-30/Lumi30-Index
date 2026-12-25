@@ -10,6 +10,28 @@
   <link rel="canonical" href="https://lumina-30.github.io/Lumi30-Index/lumi-menu-ja.html">
   <link rel="stylesheet" href="assets/lumi-menu.css?v=20260910-2">
   <link rel="stylesheet" href="assets/l30-gateway-nav.css?v=20260813-1">
+  <style>
+    /* LUMI MENU – featured entry and consolidated updates */
+    .lumi-entry-panel{margin:4px 0 18px;padding:clamp(20px,3.4vw,34px);border:1px solid rgba(120,208,255,.56);border-radius:22px;background:linear-gradient(135deg,#102f50,#07172e 75%);box-shadow:0 14px 46px rgba(0,0,0,.28)}
+    .lumi-entry-panel h2{margin:0;color:#fff;font-size:clamp(1.65rem,3vw,2.65rem);line-height:1.18;letter-spacing:-.025em;text-wrap:balance}
+    .lumi-entry-panel p:not(.eyebrow){max-width:60ch;margin:12px 0 18px;font-size:clamp(1.02rem,1.6vw,1.17rem);line-height:1.65;color:#d6e7f8}
+    .lumi-entry-panel .lumi-entry-cta{min-height:48px;padding:13px 22px;text-align:center;font-size:1.05rem;white-space:normal}
+    .lumi-entry-nav{display:flex;gap:8px 22px;align-items:center;flex-wrap:wrap;margin-top:16px;font-size:.95rem}
+    .lumi-entry-nav a{display:inline-flex;align-items:center;min-height:44px;color:#c4ecff;text-underline-offset:4px;text-decoration-thickness:1px}
+    .lumi-entry-nav a:focus-visible{outline:2px solid #bdeaff;outline-offset:3px}
+    .lumi-updates{margin:20px 0 28px;scroll-margin-top:12px}
+    .lumi-updates>h2{font-size:clamp(1.35rem,2.2vw,1.85rem);margin:0 0 12px;color:#f7fbff;line-height:1.3}
+    .lumi-updates-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+    .lumi-updates-grid>.section{display:flex;flex-direction:column;min-width:0;margin:0;padding:20px;border-radius:16px}
+    .lumi-updates-grid>.section h2{font-size:clamp(1.13rem,1.6vw,1.4rem);line-height:1.32;overflow-wrap:anywhere}
+    .lumi-updates-grid>.section p{font-size:1rem;line-height:1.6;overflow-wrap:anywhere}
+    .lumi-updates-grid>.section .button{font-size:.94rem;text-align:center;white-space:normal;min-height:46px;padding:10px 14px}
+    .lumi-updates-grid>.section p:has(.button){margin-top:auto;padding-top:12px}
+    .lumi-updates-grid>.section#official-announcement p:has(.button){margin-top:0;padding-top:0}
+    .lumi-updates-grid>.section .primary{background:#0d2c4f;color:#f7fbff;border-color:var(--line);box-shadow:none}
+    @media(max-width:860px){.lumi-updates-grid{grid-template-columns:1fr}}
+    @media(max-width:600px){.lumi-entry-panel{margin:3px 0 13px;padding:20px 17px;border-radius:18px}.lumi-entry-panel .lumi-entry-cta{width:100%;font-size:1rem;padding:13px 10px}.lumi-entry-panel h2{font-size:clamp(1.65rem,6.5vw,2rem)}.lumi-entry-nav{margin-top:10px;gap:2px 17px}.lumi-updates-grid>.section{padding:18px 16px}.lumi-updates-grid>.section .button{width:100%}}
+  </style>
 </head>
 <body>
 <div class="shell">
@@ -18,27 +40,12 @@
   <nav class="lang" aria-label="言語"><span class="current" aria-current="page">日本語</span><a id="langSwitch" href="lumi-menu.html?lang=en">EN</a></nav>
 </header>
 <main>
-<section class="section" id="human-stop-principle" aria-label="LUMINA-30の原則">
-  <p class="eyebrow">LUMINA-30の原則</p>
-  <h2>止められると確かめるまで、実行させない。</h2>
-  <p>たとえば、AIを止めても外部に送った情報は戻りません。取り消せない結果を生む操作は、結果が確定する前に人間が止められると、AIの自己申告ではない証拠で確認できた場合だけ通す。確認できなければ、その操作は保留する。</p>
-</section>
-<section class="section" id="ai-control-watch" aria-labelledby="ai-control-watch-title">
-  <h2 id="ai-control-watch-title">世界のAI制御ニュース｜LUMINA解説</h2>
-  <p>人間がAIを止められるか。公開研究と事例を、確認できたこと・分からないことに分けて紹介します。</p>
-  <p data-watch-preview hidden>注目のニュース： <strong data-watch-title></strong> (<time data-watch-date></time>)</p>
-  <p><a class="button primary" data-watch-link href="ai-control-watch-ja.html">世界のAI制御ニュースを読む</a></p>
-</section>
-<script defer src="ai-control-watch-preview.js"></script>
-<section class="section" id="okoranai-feature" aria-labelledby="okoranai-feature-title">
-  <p class="eyebrow">特別映像｜LUMINA-30</p>
-  <h2 id="okoranai-feature-title">🎬 「起こらないかもしれない」</h2>
-  <p>「起こらないかもしれない」は、安全の証明ではありません。短編動画と解説で、不可逆化する前に人間が止められるかを考えます。</p>
-  <p><a class="button primary" href="https://lumina-30.github.io/lumina-30-overview/okoranai/" data-goatcounter-click="lumi-menu-ja-okoranai-feature">動画を見る・解説を読む</a></p>
-</section>
-<section class="section" aria-label="公式お知らせ" id="official-announcement">
-  <p><a class="button primary" href="announcements/2026-12-05-human-refusal-ja.html">公式お知らせ｜人間のNOは間に合うか</a></p>
-  <p>LUMINA-30の当面の取り組みと、導入審査・事故レビューで試せる一問。</p>
+<section class="lumi-entry-panel" id="human-no-laboratory" aria-labelledby="lumiEntryTitle">
+  <p class="eyebrow">LUMI GUIDE · 体験・相談</p>
+  <h2 id="lumiEntryTitle">ルミとAIの未来を考える</h2>
+  <p>AIは本当に止められる？ 3つの操作型教材で体験し、気になる不安をルミと一緒に考えてみましょう。意見も匿名で届けられます。</p>
+  <a class="button primary lumi-entry-cta" href="https://lumina-30-global.appealingsorbet2.chatgpt.site/?lang=ja" data-goatcounter-click="lumi-menu-ja-human-no-lab">Human NO Laboratoryを体験する <span aria-hidden="true">&nbsp;→</span></a>
+  <nav class="lumi-entry-nav" aria-label="このページの案内"><a href="#heroTitle">LUMINA-30とは</a><a href="#lumi-updates">ニュース・映像・お知らせ</a></nav>
 </section>
 <section class="hero-showcase" aria-labelledby="heroTitle">
   <div class="hero-card"><img src="assets/social/lumi-menu-card-bilingual.jpg?v=20260813-2" alt="銀河宇宙を背景にしたLUMIと『The future can remain open.／未来を終わらせない選択がある』のメッセージ" fetchpriority="high"></div>
@@ -56,6 +63,33 @@
     </aside>
   </div>
 </section>
+<section class="section" id="human-stop-principle" aria-label="LUMINA-30の原則">
+  <p class="eyebrow">LUMINA-30の原則</p>
+  <h2>止められると確かめるまで、実行させない。</h2>
+  <p>たとえば、AIを止めても外部に送った情報は戻りません。取り消せない結果を生む操作は、結果が確定する前に人間が止められると、AIの自己申告ではない証拠で確認できた場合だけ通す。確認できなければ、その操作は保留する。</p>
+</section>
+<section class="lumi-updates" id="lumi-updates" aria-labelledby="lumiUpdatesTitle">
+  <h2 id="lumiUpdatesTitle">ニュース・映像・お知らせ</h2>
+  <div class="lumi-updates-grid">
+<section class="section" id="ai-control-watch" aria-labelledby="ai-control-watch-title">
+  <h2 id="ai-control-watch-title">世界のAI制御ニュース｜LUMINA解説</h2>
+  <p>人間がAIを止められるか。公開研究と事例を、確認できたこと・分からないことに分けて紹介します。</p>
+  <p data-watch-preview hidden>注目のニュース： <strong data-watch-title></strong> (<time data-watch-date></time>)</p>
+  <p><a class="button primary" data-watch-link href="ai-control-watch-ja.html">世界のAI制御ニュースを読む</a></p>
+</section>
+<section class="section" id="okoranai-feature" aria-labelledby="okoranai-feature-title">
+  <p class="eyebrow">特別映像｜LUMINA-30</p>
+  <h2 id="okoranai-feature-title">🎬 「起こらないかもしれない」</h2>
+  <p>「起こらないかもしれない」は、安全の証明ではありません。短編動画と解説で、不可逆化する前に人間が止められるかを考えます。</p>
+  <p><a class="button primary" href="https://lumina-30.github.io/lumina-30-overview/okoranai/" data-goatcounter-click="lumi-menu-ja-okoranai-feature">動画を見る・解説を読む</a></p>
+</section>
+<section class="section" aria-label="公式お知らせ" id="official-announcement">
+  <p><a class="button primary" href="announcements/2026-12-05-human-refusal-ja.html">公式お知らせ｜人間のNOは間に合うか</a></p>
+  <p>LUMINA-30の当面の取り組みと、導入審査・事故レビューで試せる一問。</p>
+</section>
+  </div>
+</section>
+<script defer src="ai-control-watch-preview.js"></script>
 <a class="evaluation-gateway" href="https://lumina-30.github.io/lumina30-wiki/ja/related-work-and-prior-art-ja.html" aria-labelledby="evaluationTitle" data-goatcounter-click="lumi-menu-ja-evaluation-compare">
   <span class="evaluation-pin" aria-hidden="true">📌</span>
   <span class="evaluation-copy">
